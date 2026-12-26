@@ -1,0 +1,4113 @@
+[
+ {
+  "id": 1,
+  "title": "ファストフード",
+  "vi": "Đồ ăn nhanh",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "ファストフードをよく食べますか。",
+     "vi": "Bạn có hay ăn đồ ăn nhanh không?",
+     "tips": [
+      {
+       "ja": "はい、よく食べます。",
+       "vi": "Có, tôi hay ăn."
+      },
+      {
+       "ja": "値段が安いからです。",
+       "vi": "Vì giá rẻ."
+      },
+      {
+       "ja": "昼ごはんに、ハンバーガーを食べます。",
+       "vi": "Bữa trưa tôi ăn hamburger."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、あまり食べません。カロリーが高いからです。",
+      "vi": "Không ăn mấy. Vì nhiều calo."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "ファストフードのいい点と悪い点は何だと思いますか。",
+     "vi": "Điểm tốt và điểm xấu của đồ ăn nhanh là gì?",
+     "tips": [
+      {
+       "ja": "いい点は安いこと、悪い点はカロリーが高いことです。",
+       "vi": "Điểm tốt là rẻ, điểm xấu là nhiều calo."
+      },
+      {
+       "ja": "手軽に利用できますが、体によくないからです。",
+       "vi": "Vì tiện nhưng không tốt cho cơ thể."
+      },
+      {
+       "ja": "食べすぎると、生活習慣病になるかもしれません。",
+       "vi": "Ăn quá nhiều có thể bị bệnh do lối sống."
+      }
+     ],
+     "src": "Sách, phần mở bài hoặc viết văn"
+    }
+   },
+   {
+    "yesno": {
+     "q": "毎日ファストフードを食べるのは、いいことだと思いますか。",
+     "vi": "Ngày nào cũng ăn đồ ăn nhanh có tốt không?",
+     "tips": [
+      {
+       "ja": "いいえ、よくないと思います。",
+       "vi": "Không, tôi nghĩ không tốt."
+      },
+      {
+       "ja": "カロリーが高いからです。",
+       "vi": "Vì nhiều calo."
+      },
+      {
+       "ja": "一週間に一回ぐらいがいいと思います。",
+       "vi": "Tôi nghĩ khoảng tuần một lần thì được."
+      }
+     ],
+     "no": {
+      "ja": "（はい）いいと思います。安くて、時間がかからないからです。",
+      "vi": "(Nếu đồng ý) Tôi nghĩ được. Vì rẻ và không mất thời gian."
+     },
+     "src": "Ý kiến"
+    },
+    "follow": {
+     "q": "健康のために、食事で何に気をつけていますか。",
+     "vi": "Vì sức khỏe, bạn chú ý gì trong ăn uống?",
+     "tips": [
+      {
+       "ja": "野菜をたくさん食べています。",
+       "vi": "Tôi ăn nhiều rau."
+      },
+      {
+       "ja": "体にいいからです。",
+       "vi": "Vì tốt cho cơ thể."
+      },
+      {
+       "ja": "カロリーが高い物は、あまり食べません。",
+       "vi": "Đồ nhiều calo thì tôi ít ăn."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "あなたの国には、どんなファストフードがありますか。",
+    "vi": "Nước bạn có những đồ ăn nhanh nào?",
+    "tips": [
+     {
+      "ja": "バインミーやフォーがあります。",
+      "vi": "Có bánh mì và phở."
+     },
+     {
+      "ja": "安くて、手軽に食べられるからです。",
+      "vi": "Vì rẻ và ăn được dễ dàng."
+     },
+     {
+      "ja": "私は毎朝バインミーを食べます。",
+      "vi": "Sáng nào tôi cũng ăn bánh mì."
+     }
+    ],
+    "pattern": "N1といえば、N2だ",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "ファストフードに、一か月でいくらぐらいお金を使っていますか。",
+    "vi": "Một tháng bạn chi khoảng bao nhiêu tiền cho đồ ăn nhanh?",
+    "tips": [
+     {
+      "ja": "20万ドンぐらい使っています。",
+      "vi": "Khoảng 200 nghìn đồng."
+     },
+     {
+      "ja": "一週間に一回だけ食べるからです。",
+      "vi": "Vì tuần chỉ ăn một lần."
+     },
+     {
+      "ja": "先月は、50万ドンも使ってしまいました。",
+      "vi": "Tháng trước tôi lỡ tiêu tận 500 nghìn."
+     }
+    ],
+    "pattern": "数量 + も",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "ファストフードを利用する人が多いのは、どうしてだと思いますか。",
+    "vi": "Theo bạn vì sao nhiều người dùng đồ ăn nhanh?",
+    "tips": [
+     {
+      "ja": "理由は、安いこと、時間がかからないことです。",
+      "vi": "Lý do là rẻ và không mất thời gian."
+     },
+     {
+      "ja": "忙しい人が多いからです。",
+      "vi": "Vì nhiều người bận rộn."
+     },
+     {
+      "ja": "店が明るくて、入りやすいことも理由です。",
+      "vi": "Quán sáng sủa, dễ vào cũng là một lý do."
+     }
+    ],
+    "pattern": "Nは〜こと、〜ことだ",
+    "src": "Theo chủ đề bài đọc"
+   },
+   {
+    "q": "子どもにファストフードをよく食べさせてもいいと思いますか。",
+    "vi": "Cho trẻ ăn đồ ăn nhanh thường xuyên có được không?",
+    "tips": [
+     {
+      "ja": "いいえ、よくないと思います。",
+      "vi": "Không, tôi nghĩ không tốt."
+     },
+     {
+      "ja": "野菜が少なくて、カロリーが高いからです。",
+      "vi": "Vì ít rau và nhiều calo."
+     },
+     {
+      "ja": "子どもには、家の料理が一番いいです。",
+      "vi": "Với trẻ, món nhà nấu là tốt nhất."
+     }
+    ],
+    "pattern": "〜からです",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "大学生になってから、ファストフードを食べることが増えましたか。",
+    "vi": "Từ khi là sinh viên, em có ăn đồ ăn nhanh nhiều hơn không?",
+    "tips": [
+     {
+      "ja": "はい、増えました。",
+      "vi": "Có, tăng ạ."
+     },
+     {
+      "ja": "忙しくて、料理をする時間がないからです。",
+      "vi": "Vì bận, không có thời gian nấu ăn."
+     },
+     {
+      "ja": "一週間に3回も食べます。",
+      "vi": "Một tuần em ăn tận 3 lần."
+     }
+    ],
+    "pattern": "数量 + も",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "あなたの国の代表的な食べ物といえば、何ですか。",
+    "vi": "Nói đến món tiêu biểu của nước bạn thì là gì?",
+    "tips": [
+     {
+      "ja": "代表的な食べ物といえば、フォーです。",
+      "vi": "Nói đến món tiêu biểu thì là phở."
+     },
+     {
+      "ja": "安くて、おいしいからです。",
+      "vi": "Vì rẻ và ngon."
+     },
+     {
+      "ja": "観光客も、よくフォーを食べます。",
+      "vi": "Khách du lịch cũng hay ăn phở."
+     }
+    ],
+    "pattern": "N1といえば、N2だ",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "ファストフードと伝統的な料理と、どちらが好きですか。どうしてですか。",
+    "vi": "Em thích đồ ăn nhanh hay món truyền thống? Vì sao?",
+    "tips": [
+     {
+      "ja": "伝統的な料理のほうが好きです。",
+      "vi": "Em thích món truyền thống hơn."
+     },
+     {
+      "ja": "野菜の種類が多くて、体にいいからです。",
+      "vi": "Vì nhiều loại rau, tốt cho cơ thể."
+     },
+     {
+      "ja": "例えば、母が作るフォーが大好きです。",
+      "vi": "Ví dụ em rất thích phở mẹ nấu."
+     }
+    ],
+    "pattern": "伝統的な・種類",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "学生がよくファストフードを食べる理由は、何だと思いますか。",
+    "vi": "Theo em vì sao sinh viên hay ăn đồ ăn nhanh?",
+    "tips": [
+     {
+      "ja": "理由は、値段が安いこと、すぐ食べられることだと思います。",
+      "vi": "Em nghĩ lý do là giá rẻ và ăn được ngay."
+     },
+     {
+      "ja": "学生は、お金も時間もあまりないからです。",
+      "vi": "Vì sinh viên không có nhiều tiền lẫn thời gian."
+     },
+     {
+      "ja": "大学の近くにも、ハンバーガーの店がたくさんあります。",
+      "vi": "Gần trường cũng có nhiều quán hamburger."
+     }
+    ],
+    "pattern": "Nは〜こと、〜ことだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "健康のために、何かしていますか。",
+    "vi": "Bạn có đang làm gì vì sức khỏe không?",
+    "tips": [
+     {
+      "ja": "はい、毎朝走っています。",
+      "vi": "Có, sáng nào tôi cũng chạy bộ."
+     },
+     {
+      "ja": "最近、体重が増え始めたからです。",
+      "vi": "Vì gần đây cân nặng của tôi bắt đầu tăng."
+     },
+     {
+      "ja": "それに、カロリーが高い物を食べないようにしています。",
+      "vi": "Ngoài ra tôi cố không ăn đồ nhiều calo."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、何もしていません。忙しくて時間がないからです。",
+     "vi": "Không, tôi chưa làm gì. Vì bận, không có thời gian."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "健康のために、一番大切なことは何だと思いますか。",
+    "vi": "Theo bạn điều quan trọng nhất cho sức khỏe là gì?",
+    "tips": [
+     {
+      "ja": "一番大切なのは、よく寝ることだと思います。",
+      "vi": "Tôi nghĩ quan trọng nhất là ngủ đủ."
+     },
+     {
+      "ja": "寝ないと、すぐ病気になるからです。",
+      "vi": "Vì không ngủ thì dễ ốm."
+     },
+     {
+      "ja": "例えば、私は毎日7時間寝るようにしています。",
+      "vi": "Ví dụ, mỗi ngày tôi cố ngủ 7 tiếng."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "コンビニを利用する人が多い理由は何ですか。",
+    "vi": "Lý do nhiều người dùng cửa hàng tiện lợi là gì?",
+    "tips": [
+     {
+      "ja": "理由は、便利なこと、遅くまで開いていることです。",
+      "vi": "Lý do là tiện và mở cửa đến khuya."
+     },
+     {
+      "ja": "忙しい人は、買い物の時間がないからです。",
+      "vi": "Vì người bận rộn không có thời gian mua sắm."
+     },
+     {
+      "ja": "私も、授業の前によく飲み物を買います。",
+      "vi": "Tôi cũng hay mua đồ uống trước giờ học."
+     }
+    ],
+    "pattern": "Nは〜こと、〜ことだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本語は、いつ勉強し始めましたか。",
+    "vi": "Bạn bắt đầu học tiếng Nhật khi nào?",
+    "tips": [
+     {
+      "ja": "大学に入ってから、勉強し始めました。",
+      "vi": "Tôi bắt đầu học từ khi vào đại học."
+     },
+     {
+      "ja": "日本の会社で働きたいからです。",
+      "vi": "Vì tôi muốn làm ở công ty Nhật."
+     },
+     {
+      "ja": "今は毎日2時間も勉強しています。",
+      "vi": "Giờ mỗi ngày tôi học tận 2 tiếng."
+     }
+    ],
+    "pattern": "V始める・数量 + も",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "最近、無駄遣いをしましたか。何を買いましたか。",
+    "vi": "Gần đây bạn có tiêu hoang không? Đã mua gì?",
+    "tips": [
+     {
+      "ja": "はい、新しい服を買ってしまいました。",
+      "vi": "Có, tôi đã lỡ mua quần áo mới."
+     },
+     {
+      "ja": "とても安くなっていたからです。",
+      "vi": "Vì đang giảm giá rất nhiều."
+     },
+     {
+      "ja": "でも、あまり着ていないので、もったいないです。",
+      "vi": "Nhưng tôi ít mặc nên thấy phí."
+     }
+    ],
+    "pattern": "もったいない・無駄遣い",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "title": "地震",
+  "vi": "Động đất",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "地震にあったことがありますか。",
+     "vi": "Bạn đã từng gặp động đất chưa?",
+     "tips": [
+      {
+       "ja": "はい、一回あります。",
+       "vi": "Có, một lần."
+      },
+      {
+       "ja": "日本へ旅行した時、地震が起きました。",
+       "vi": "Khi tôi du lịch Nhật thì có động đất."
+      },
+      {
+       "ja": "少し揺れて、慌てました。",
+       "vi": "Rung nhẹ và tôi đã hoảng."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、ありません。ベトナムは地震が少ないからです。",
+      "vi": "Chưa. Vì Việt Nam ít động đất."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "地震が起きたら、まず何をしなければなりませんか。",
+     "vi": "Khi động đất xảy ra, trước hết phải làm gì?",
+     "tips": [
+      {
+       "ja": "まず、机の下に入らなければなりません。",
+       "vi": "Trước hết phải chui xuống gầm bàn."
+      },
+      {
+       "ja": "上から物が落ちるかもしれないからです。",
+       "vi": "Vì đồ vật có thể rơi từ trên xuống."
+      },
+      {
+       "ja": "揺れがおさまったら、火を消して、ドアを開けます。",
+       "vi": "Hết rung thì tắt lửa và mở cửa."
+      }
+     ],
+     "src": "Theo chủ đề bài đọc"
+    }
+   },
+   {
+    "yesno": {
+     "q": "学校で避難訓練をしたことがありますか。",
+     "vi": "Bạn đã từng tập sơ tán ở trường chưa?",
+     "tips": [
+      {
+       "ja": "はい、高校の時にあります。",
+       "vi": "Có, hồi cấp ba."
+      },
+      {
+       "ja": "火事の時のためです。",
+       "vi": "Để phòng khi cháy."
+      },
+      {
+       "ja": "みんなで階段で外に出ました。",
+       "vi": "Mọi người cùng ra ngoài bằng cầu thang."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、ありません。学校に訓練がなかったからです。",
+      "vi": "Chưa. Vì trường không có tập huấn."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "すべての学校で、毎年避難訓練をするべきだと思いますか。",
+     "vi": "Mọi trường có nên tập sơ tán hằng năm không?",
+     "tips": [
+      {
+       "ja": "はい、するべきだと思います。",
+       "vi": "Có, tôi nghĩ nên."
+      },
+      {
+       "ja": "訓練をしておけば、慌てないからです。",
+       "vi": "Vì tập trước thì sẽ không hoảng."
+      },
+      {
+       "ja": "避難場所も覚えられます。",
+       "vi": "Cũng nhớ được chỗ sơ tán."
+      }
+     ],
+     "src": "Ý kiến"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "あなたの国では、地震がありますか。",
+    "vi": "Nước bạn có động đất không?",
+    "tips": [
+     {
+      "ja": "あまりありません。",
+      "vi": "Không có mấy."
+     },
+     {
+      "ja": "日本ほど地震が多くない国だからです。",
+      "vi": "Vì là nước không nhiều động đất như Nhật."
+     },
+     {
+      "ja": "でも、台風や大雨は多いです。",
+      "vi": "Nhưng bão và mưa lớn thì nhiều."
+     }
+    ],
+    "pattern": "XはYほど〜ない",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "地震が起きた時、一番大切なことは何ですか。",
+    "vi": "Khi có động đất, điều quan trọng nhất là gì?",
+    "tips": [
+     {
+      "ja": "一番大切なのは、慌てないことです。",
+      "vi": "Quan trọng nhất là không hoảng hốt."
+     },
+     {
+      "ja": "慌てると、危ないからです。",
+      "vi": "Vì hoảng hốt thì nguy hiểm."
+     },
+     {
+      "ja": "それから、エレベーターを使わないことも大切です。",
+      "vi": "Không dùng thang máy cũng quan trọng."
+     }
+    ],
+    "pattern": "〜のは〜だ",
+    "src": "Theo chủ đề bài đọc"
+   },
+   {
+    "q": "地震のために、何を準備しておいたらいいですか。",
+    "vi": "Nên chuẩn bị sẵn gì để phòng động đất?",
+    "tips": [
+     {
+      "ja": "水や食料を準備しておいたらいいです。",
+      "vi": "Nên chuẩn bị sẵn nước, lương thực."
+     },
+     {
+      "ja": "万一の時、買えないかもしれないからです。",
+      "vi": "Vì lỡ có chuyện có thể không mua được."
+     },
+     {
+      "ja": "家族と連絡方法も決めておきます。",
+      "vi": "Cũng quyết định sẵn cách liên lạc với gia đình."
+     }
+    ],
+    "pattern": "Vておく",
+    "src": "Theo chủ đề bài đọc"
+   },
+   {
+    "q": "大学や寮で地震が起きたら、どうしますか。",
+    "vi": "Nếu động đất ở trường hay ký túc xá, em làm gì?",
+    "tips": [
+     {
+      "ja": "机の下に入って、待ちます。",
+      "vi": "Em chui xuống gầm bàn và chờ."
+     },
+     {
+      "ja": "揺れている時に動くのは、危ないからです。",
+      "vi": "Vì di chuyển lúc đang rung thì nguy hiểm."
+     },
+     {
+      "ja": "揺れがおさまったら、階段で外に出ます。",
+      "vi": "Hết rung thì em ra ngoài bằng cầu thang."
+     }
+    ],
+    "pattern": "揺れがおさまる",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "家に、いつも水や食料を置いておくべきだと思いますか。",
+    "vi": "Có nên luôn để sẵn nước và lương thực trong nhà không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "災害はいつ起きるか、わからないからです。",
+      "vi": "Vì không biết thiên tai xảy ra lúc nào."
+     },
+     {
+      "ja": "台風の時も、役に立ちます。",
+      "vi": "Khi có bão cũng hữu ích."
+     }
+    ],
+    "pattern": "Vておく・Vるべきだ",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "あなたの国では、どんな災害が多いですか。",
+    "vi": "Nước bạn hay có thiên tai gì?",
+    "tips": [
+     {
+      "ja": "多いのは台風です。",
+      "vi": "Hay có bão."
+     },
+     {
+      "ja": "海が近いからです。",
+      "vi": "Vì gần biển."
+     },
+     {
+      "ja": "台風の前に、食料を買っておきます。",
+      "vi": "Trước bão tôi mua sẵn lương thực."
+     }
+    ],
+    "pattern": "〜のは〜だ",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "大学や寮で地震が起きたら、どうやって逃げますか。",
+    "vi": "Nếu động đất xảy ra ở trường hay ký túc xá, em sẽ chạy thoát thế nào?",
+    "tips": [
+     {
+      "ja": "揺れがおさまってから、階段で外に出ます。",
+      "vi": "Hết rung rồi em ra ngoài bằng cầu thang."
+     },
+     {
+      "ja": "エレベーターは、止まるかもしれないからです。",
+      "vi": "Vì thang máy có thể bị dừng."
+     },
+     {
+      "ja": "慌てないで、広い場所に避難します。",
+      "vi": "Em không hoảng hốt mà sơ tán đến chỗ rộng."
+     }
+    ],
+    "pattern": "揺れがおさまる・避難",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "地震のために、家で何を準備しておくべきですか。",
+    "vi": "Nên chuẩn bị sẵn gì ở nhà để phòng động đất?",
+    "tips": [
+     {
+      "ja": "水と食料を準備しておくべきです。",
+      "vi": "Nên chuẩn bị sẵn nước và lương thực."
+     },
+     {
+      "ja": "万一の時、店で買えなくなるからです。",
+      "vi": "Vì khi có chuyện sẽ không mua được ở cửa hàng."
+     },
+     {
+      "ja": "家族との連絡方法も決めておきます。",
+      "vi": "Cũng quyết định trước cách liên lạc với gia đình."
+     }
+    ],
+    "pattern": "Vておく・万一",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本へ留学するとしたら、地震が心配ですか。",
+    "vi": "Nếu đi du học Nhật, em có lo về động đất không?",
+    "tips": [
+     {
+      "ja": "はい、少し心配です。",
+      "vi": "Có, em hơi lo."
+     },
+     {
+      "ja": "日本は地震が多い国だからです。",
+      "vi": "Vì Nhật là nước nhiều động đất."
+     },
+     {
+      "ja": "日本へ行く前に、避難のしかたを調べておきます。",
+      "vi": "Trước khi đi em sẽ tìm hiểu sẵn cách sơ tán."
+     }
+    ],
+    "pattern": "Vておく",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "地震の時、してはいけないことは何ですか。",
+    "vi": "Khi động đất, không được làm gì?",
+    "tips": [
+     {
+      "ja": "慌てて外に出てはいけません。",
+      "vi": "Không được hoảng hốt chạy ra ngoài."
+     },
+     {
+      "ja": "上から物が落ちてくるかもしれないからです。",
+      "vi": "Vì đồ vật có thể rơi từ trên xuống."
+     },
+     {
+      "ja": "揺れている時は、火を消そうとしても危ないです。",
+      "vi": "Lúc đang rung mà cố tắt lửa cũng nguy hiểm."
+     }
+    ],
+    "pattern": "V（よ）うとしても",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "大きい地震が起きたら、まず何をしたらいいですか。",
+    "vi": "Nếu có động đất lớn thì trước hết nên làm gì?",
+    "tips": [
+     {
+      "ja": "まず、机の下に入ったらいいです。",
+      "vi": "Trước hết nên chui xuống gầm bàn."
+     },
+     {
+      "ja": "家具が倒れるかもしれないからです。",
+      "vi": "Vì đồ đạc có thể đổ."
+     },
+     {
+      "ja": "揺れがおさまったら、火を消して、ドアを開けます。",
+      "vi": "Khi hết rung thì tắt lửa và mở cửa."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "避難訓練は必要だと思いますか。どうしてですか。",
+    "vi": "Bạn có nghĩ tập huấn sơ tán là cần thiết không? Vì sao?",
+    "tips": [
+     {
+      "ja": "はい、必要だと思います。",
+      "vi": "Có, tôi nghĩ là cần."
+     },
+     {
+      "ja": "練習しておけば、万一の時に慌てないからです。",
+      "vi": "Vì tập trước thì khi có chuyện sẽ không hoảng."
+     },
+     {
+      "ja": "家族と避難場所も決めておいたほうがいいです。",
+      "vi": "Cũng nên quyết định trước nơi sơ tán với gia đình."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本語の勉強で、一番難しいのは何ですか。",
+    "vi": "Học tiếng Nhật cái gì khó nhất?",
+    "tips": [
+     {
+      "ja": "一番難しいのは漢字です。",
+      "vi": "Khó nhất là chữ Hán."
+     },
+     {
+      "ja": "覚えようとしても、すぐ忘れてしまうからです。",
+      "vi": "Vì cố nhớ cũng quên ngay."
+     },
+     {
+      "ja": "だから、毎日5つずつ書いて練習しています。",
+      "vi": "Nên mỗi ngày tôi viết luyện 5 chữ."
+     }
+    ],
+    "pattern": "〜のは〜だ・V（よ）うとしても",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "旅行の前に、何をしておきますか。",
+    "vi": "Trước khi du lịch bạn làm sẵn những gì?",
+    "tips": [
+     {
+      "ja": "ホテルを予約しておきます。",
+      "vi": "Tôi đặt khách sạn trước."
+     },
+     {
+      "ja": "近くなると、値段が高くなるからです。",
+      "vi": "Vì gần ngày thì giá cao lên."
+     },
+     {
+      "ja": "おいしい店も調べておきます。",
+      "vi": "Tôi cũng tra trước quán ngon."
+     }
+    ],
+    "pattern": "Vておく",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "今、生活で困っているのは、どんなことですか。",
+    "vi": "Hiện trong cuộc sống bạn khó khăn chuyện gì?",
+    "tips": [
+     {
+      "ja": "困っているのは、朝起きられないことです。",
+      "vi": "Khó khăn là tôi không dậy sớm được."
+     },
+     {
+      "ja": "宿題が多くて、寝るのが遅いからです。",
+      "vi": "Vì bài tập nhiều nên ngủ muộn."
+     },
+     {
+      "ja": "昨日も寝坊して、授業に遅れてしまいました。",
+      "vi": "Hôm qua tôi cũng ngủ quên và muộn học."
+     }
+    ],
+    "pattern": "〜のは〜ことだ",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "title": "最近の子ども",
+  "vi": "Trẻ em ngày nay",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "子どもの時、スマホを持っていましたか。",
+     "vi": "Hồi nhỏ bạn có điện thoại thông minh không?",
+     "tips": [
+      {
+       "ja": "はい、中学生の時に持っていました。",
+       "vi": "Có, hồi cấp hai."
+      },
+      {
+       "ja": "親が買ってくれたからです。",
+       "vi": "Vì bố mẹ mua cho."
+      },
+      {
+       "ja": "よくゲームをしました。",
+       "vi": "Tôi hay chơi game."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、持っていませんでした。高価だったからです。",
+      "vi": "Không. Vì nó đắt."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "小学生も、自分専用のスマホを持つべきだと思いますか。",
+     "vi": "Học sinh tiểu học có nên có điện thoại riêng không?",
+     "tips": [
+      {
+       "ja": "いいえ、そう思いません。",
+       "vi": "Không, tôi không nghĩ vậy."
+      },
+      {
+       "ja": "ゲームをしてばかりいるからです。",
+       "vi": "Vì các em sẽ chỉ toàn chơi game."
+      },
+      {
+       "ja": "中学生になってから持ったほうがいいです。",
+       "vi": "Lên cấp hai hãy có thì tốt hơn."
+      }
+     ],
+     "src": "Ý kiến"
+    }
+   },
+   {
+    "yesno": {
+     "q": "最近の子どもは、昔の子どもより幸せだと思いますか。",
+     "vi": "Trẻ em ngày nay có hạnh phúc hơn ngày xưa không?",
+     "tips": [
+      {
+       "ja": "はい、幸せだと思います。",
+       "vi": "Có, tôi nghĩ vậy."
+      },
+      {
+       "ja": "欲しい物を、すぐ買ってもらえるからです。",
+       "vi": "Vì muốn gì được mua ngay."
+      },
+      {
+       "ja": "王様のような子どももいます。",
+       "vi": "Có những đứa trẻ như ông vua."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、そう思いません。外であまり遊べないからです。",
+      "vi": "Không. Vì không được chơi ngoài trời mấy."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "あなたが子どもの時と、今の子どもと、何が違いますか。",
+     "vi": "Hồi em nhỏ và trẻ em bây giờ khác nhau ở điểm nào?",
+     "tips": [
+      {
+       "ja": "遊び方が違います。",
+       "vi": "Khác cách chơi."
+      },
+      {
+       "ja": "今の子どもは、スマホを見てばかりいるからです。",
+       "vi": "Vì trẻ bây giờ chỉ toàn xem điện thoại."
+      },
+      {
+       "ja": "私は、よく外で遊びました。",
+       "vi": "Tôi thì hay chơi ngoài trời."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "子どもの時、一番欲しかった物は何ですか。",
+    "vi": "Hồi nhỏ bạn muốn thứ gì nhất?",
+    "tips": [
+     {
+      "ja": "自転車が一番欲しかったです。",
+      "vi": "Tôi muốn xe đạp nhất."
+     },
+     {
+      "ja": "友だちが持っていたからです。",
+      "vi": "Vì bạn tôi có."
+     },
+     {
+      "ja": "誕生日に、父が買ってくれました。",
+      "vi": "Sinh nhật bố đã mua cho."
+     }
+    ],
+    "pattern": "欲しい",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "最近の子どもは、高価な物を持ちすぎていると思いますか。",
+    "vi": "Trẻ em gần đây có quá nhiều đồ đắt tiền không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "小学生も、スマホやタブレットを持っているからです。",
+      "vi": "Vì học sinh tiểu học cũng có điện thoại, máy tính bảng."
+     },
+     {
+      "ja": "子どもには、高価な物は必要ないです。",
+      "vi": "Trẻ con không cần đồ đắt tiền."
+     }
+    ],
+    "pattern": "高価な",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "親が子どもに高価な物を買ってしまうのは、どうしてだと思いますか。",
+    "vi": "Theo bạn vì sao bố mẹ lỡ mua đồ đắt tiền cho con?",
+    "tips": [
+     {
+      "ja": "子どもが欲しがるからです。",
+      "vi": "Vì con đòi."
+     },
+     {
+      "ja": "親は、子どもを喜ばせたいんです。",
+      "vi": "Bố mẹ muốn làm con vui."
+     },
+     {
+      "ja": "私の父も、つい買ってしまいます。",
+      "vi": "Bố tôi cũng hay lỡ mua."
+     }
+    ],
+    "pattern": "〜のは〜からだ・ついVてしまう",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "親は、子どもが欲しがる物を、いつでも買ってあげるべきだと思いますか。",
+    "vi": "Bố mẹ có nên luôn mua thứ con đòi không?",
+    "tips": [
+     {
+      "ja": "いいえ、そう思いません。",
+      "vi": "Không, tôi không nghĩ vậy."
+     },
+     {
+      "ja": "物を大切にしなくなるからです。",
+      "vi": "Vì trẻ sẽ không biết giữ gìn đồ."
+     },
+     {
+      "ja": "誕生日だけ買ってあげたらいいです。",
+      "vi": "Chỉ mua dịp sinh nhật là được."
+     }
+    ],
+    "pattern": "Nを欲しがる",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "大学生のあなたも、スマホを使いすぎていますか。",
+    "vi": "Là sinh viên, em có dùng điện thoại quá nhiều không?",
+    "tips": [
+     {
+      "ja": "はい、使いすぎています。",
+      "vi": "Có, em dùng quá nhiều."
+     },
+     {
+      "ja": "つい動画を見てしまうからです。",
+      "vi": "Vì lỡ xem video."
+     },
+     {
+      "ja": "昨日は5時間も使いました。",
+      "vi": "Hôm qua em dùng tận 5 tiếng."
+     }
+    ],
+    "pattern": "ついVてしまう",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "最近の子どもについて、どう思いますか。",
+    "vi": "Bạn nghĩ gì về trẻ em ngày nay?",
+    "tips": [
+     {
+      "ja": "外で遊びたがらないと思います。",
+      "vi": "Tôi thấy các em không muốn chơi ngoài trời."
+     },
+     {
+      "ja": "家でゲームができるからです。",
+      "vi": "Vì ở nhà chơi game được."
+     },
+     {
+      "ja": "弟も、ゲームをしてばかりいます。",
+      "vi": "Em trai tôi cũng chỉ toàn chơi game."
+     }
+    ],
+    "pattern": "Vたがる・Vてばかりいる",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "子どもは、何歳からスマホを持ったほうがいいと思いますか。",
+    "vi": "Theo em trẻ nên có điện thoại từ mấy tuổi?",
+    "tips": [
+     {
+      "ja": "中学生になってからがいいと思います。",
+      "vi": "Em nghĩ từ khi lên cấp hai thì tốt."
+     },
+     {
+      "ja": "小学生は、ついゲームをしてしまうからです。",
+      "vi": "Vì học sinh tiểu học sẽ lỡ chơi game."
+     },
+     {
+      "ja": "小学生には、電話だけできる携帯で十分です。",
+      "vi": "Với tiểu học thì điện thoại chỉ gọi được là đủ."
+     }
+    ],
+    "pattern": "ついVてしまう",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "子どもに高価なブランドの物を買うのは、いいことだと思いますか。",
+    "vi": "Em có nghĩ mua đồ hiệu đắt tiền cho trẻ là tốt không?",
+    "tips": [
+     {
+      "ja": "いいえ、よくないと思います。",
+      "vi": "Không, em nghĩ không tốt."
+     },
+     {
+      "ja": "子どもは、すぐ大きくなるからです。",
+      "vi": "Vì trẻ lớn rất nhanh."
+     },
+     {
+      "ja": "それに、もっと高い物を欲しがるようになります。",
+      "vi": "Hơn nữa trẻ sẽ đòi thứ đắt hơn."
+     }
+    ],
+    "pattern": "Nを欲しがる・ブランド",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "外で遊びたがらない子どもに、何と言いますか。",
+    "vi": "Với trẻ không muốn chơi ngoài trời, em sẽ nói gì?",
+    "tips": [
+     {
+      "ja": "「いっしょにサッカーをしよう」と言います。",
+      "vi": "Em sẽ nói \"cùng đá bóng nào\"."
+     },
+     {
+      "ja": "ゲームばかりするのは、体によくないからです。",
+      "vi": "Vì toàn chơi game không tốt cho sức khỏe."
+     },
+     {
+      "ja": "弟も、友だちがいれば外で遊びたがります。",
+      "vi": "Em trai em cũng vậy, có bạn là muốn ra ngoài chơi."
+     }
+    ],
+    "pattern": "Vたがる・Nばかり",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "子どもがスマホを持つことを、どう思いますか。",
+    "vi": "Bạn nghĩ sao về việc trẻ em có điện thoại?",
+    "tips": [
+     {
+      "ja": "小さい子どもには、まだ早いと思います。",
+      "vi": "Tôi nghĩ với trẻ nhỏ thì còn sớm."
+     },
+     {
+      "ja": "つい長い時間使ってしまうからです。",
+      "vi": "Vì sẽ lỡ dùng quá lâu."
+     },
+     {
+      "ja": "例えば、1日1時間と決めたら、いいと思います。",
+      "vi": "Ví dụ quy định mỗi ngày 1 tiếng thì tốt."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "今、欲しい物がありますか。",
+    "vi": "Hiện bạn có muốn thứ gì không?",
+    "tips": [
+     {
+      "ja": "はい、新しいパソコンが欲しいです。",
+      "vi": "Có, tôi muốn máy tính mới."
+     },
+     {
+      "ja": "今のパソコンは古くて、遅いからです。",
+      "vi": "Vì máy hiện tại cũ và chậm."
+     },
+     {
+      "ja": "友だちが使っているような軽いパソコンがいいです。",
+      "vi": "Tôi muốn máy nhẹ như cái bạn tôi đang dùng."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、特にありません。今の物で十分だからです。",
+     "vi": "Không có gì đặc biệt. Vì đồ hiện có là đủ rồi."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "子どもの時は、どんな物が欲しかったですか。",
+    "vi": "Hồi nhỏ bạn từng muốn thứ gì?",
+    "tips": [
+     {
+      "ja": "自転車が欲しかったです。",
+      "vi": "Tôi muốn có xe đạp."
+     },
+     {
+      "ja": "友だちがみんな持っていたからです。",
+      "vi": "Vì bạn bè đều có."
+     },
+     {
+      "ja": "誕生日に父が買ってくれて、とてもうれしかったです。",
+      "vi": "Sinh nhật bố mua cho, tôi rất vui."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "今の大学を選んだのは、どうしてですか。",
+    "vi": "Vì sao bạn chọn trường đại học hiện tại?",
+    "tips": [
+     {
+      "ja": "選んだのは、ITと日本語を勉強できるからです。",
+      "vi": "Tôi chọn vì có thể học IT và tiếng Nhật."
+     },
+     {
+      "ja": "将来、日本の企業で働きたいんです。",
+      "vi": "Tương lai tôi muốn làm ở doanh nghiệp Nhật."
+     },
+     {
+      "ja": "それに、いい先生がたくさんいます。",
+      "vi": "Hơn nữa có nhiều thầy cô giỏi."
+     }
+    ],
+    "pattern": "〜のは〜からだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "やめたいのに、ついしてしまうことは何ですか。",
+    "vi": "Việc gì muốn bỏ mà bạn vẫn lỡ làm?",
+    "tips": [
+     {
+      "ja": "寝る前に、ついスマホを見てしまいます。",
+      "vi": "Trước khi ngủ tôi lỡ xem điện thoại."
+     },
+     {
+      "ja": "面白い動画がたくさんあるからです。",
+      "vi": "Vì có nhiều video hay."
+     },
+     {
+      "ja": "昨日も2時まで見てしまって、今日は眠いです。",
+      "vi": "Hôm qua cũng xem đến 2 giờ nên nay buồn ngủ."
+     }
+    ],
+    "pattern": "ついVてしまう",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "あなたの親友は、どんな人ですか。",
+    "vi": "Bạn thân của bạn là người thế nào?",
+    "tips": [
+     {
+      "ja": "太陽のように明るい人です。",
+      "vi": "Là người vui tươi như mặt trời."
+     },
+     {
+      "ja": "いつも笑っているからです。",
+      "vi": "Vì lúc nào cũng cười."
+     },
+     {
+      "ja": "私が困った時、すぐ助けてくれます。",
+      "vi": "Khi tôi gặp khó khăn, bạn ấy giúp ngay."
+     }
+    ],
+    "pattern": "Nのように",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "title": "日本のイメージ",
+  "vi": "Hình ảnh nước Nhật",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "日本へ行ったことがありますか。",
+     "vi": "Bạn đã từng đi Nhật chưa?",
+     "tips": [
+      {
+       "ja": "はい、一回あります。",
+       "vi": "Có, một lần."
+      },
+      {
+       "ja": "日本の文化が好きだからです。",
+       "vi": "Vì tôi thích văn hóa Nhật."
+      },
+      {
+       "ja": "町がとてもきれいでした。",
+       "vi": "Phố xá rất sạch đẹp."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、まだありません。お金がかかるからです。",
+      "vi": "Chưa. Vì tốn tiền."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "日本に、どんなイメージを持っていますか。",
+     "vi": "Bạn có ấn tượng gì về nước Nhật?",
+     "tips": [
+      {
+       "ja": "人が親切で、町がきれいなイメージです。",
+       "vi": "Ấn tượng người tốt bụng, phố sạch đẹp."
+      },
+      {
+       "ja": "アニメや動画で見たからです。",
+       "vi": "Vì tôi xem trong anime và video."
+      },
+      {
+       "ja": "食事もおいしいと思います。",
+       "vi": "Tôi nghĩ đồ ăn cũng ngon."
+      }
+     ],
+     "src": "Sách, phần mở bài hoặc viết văn"
+    }
+   },
+   {
+    "yesno": {
+     "q": "日本人は礼儀正しいと思いますか。",
+     "vi": "Người Nhật có lễ phép không?",
+     "tips": [
+      {
+       "ja": "はい、そう思います。",
+       "vi": "Có, tôi nghĩ vậy."
+      },
+      {
+       "ja": "きちんと挨拶をするからです。",
+       "vi": "Vì họ chào hỏi đàng hoàng."
+      },
+      {
+       "ja": "日本人の先生も、とても丁寧です。",
+       "vi": "Thầy cô người Nhật cũng rất lịch sự."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、みんながそうだとは思いません。人によって違うからです。",
+      "vi": "Không phải ai cũng vậy. Vì tùy từng người."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "ベトナム人は、外国人にどんなイメージを持たれていると思いますか。",
+     "vi": "Người nước ngoài có ấn tượng gì về người Việt?",
+     "tips": [
+      {
+       "ja": "明るくて、親切なイメージだと思います。",
+       "vi": "Tôi nghĩ là vui vẻ, tốt bụng."
+      },
+      {
+       "ja": "よく笑うからです。",
+       "vi": "Vì hay cười."
+      },
+      {
+       "ja": "道で困っている人も助けます。",
+       "vi": "Còn giúp người gặp khó trên đường."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "日本のいいところは、何だと思いますか。",
+    "vi": "Theo bạn điểm hay của nước Nhật là gì?",
+    "tips": [
+     {
+      "ja": "人が親切なところだと思います。",
+      "vi": "Tôi nghĩ là người dân tốt bụng."
+     },
+     {
+      "ja": "おもてなしの心があるからです。",
+      "vi": "Vì có lòng hiếu khách."
+     },
+     {
+      "ja": "町もきれいで、治安もいいです。",
+      "vi": "Phố cũng sạch, an ninh cũng tốt."
+     }
+    ],
+    "pattern": "おもてなしの心",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "ベトナムで、日本の食べ物は人気がありますか。",
+    "vi": "Ở Việt Nam, đồ ăn Nhật có được ưa chuộng không?",
+    "tips": [
+     {
+      "ja": "はい、人気があります。",
+      "vi": "Có, được ưa chuộng."
+     },
+     {
+      "ja": "新鮮で、おいしいからです。",
+      "vi": "Vì tươi và ngon."
+     },
+     {
+      "ja": "すしの店が増えてきました。",
+      "vi": "Quán sushi ngày càng nhiều."
+     }
+    ],
+    "pattern": "Vてきた",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "日本へ行く前に、日本の習慣を勉強しておくべきだと思いますか。",
+    "vi": "Trước khi đi Nhật có nên học trước phong tục Nhật không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "知らないと、失礼になるかもしれないからです。",
+      "vi": "Vì không biết thì có thể thất lễ."
+     },
+     {
+      "ja": "例えば、家に入る時、靴を脱ぎます。",
+      "vi": "Ví dụ khi vào nhà thì cởi giày."
+     }
+    ],
+    "pattern": "Vておく・Vるべきだ",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "日本語を勉強してから、日本のイメージは変わりましたか。",
+    "vi": "Từ khi học tiếng Nhật, hình ảnh nước Nhật trong em có thay đổi không?",
+    "tips": [
+     {
+      "ja": "はい、変わってきました。",
+      "vi": "Có, đã dần thay đổi."
+     },
+     {
+      "ja": "日本の文化がわかってきたからです。",
+      "vi": "Vì em dần hiểu văn hóa Nhật."
+     },
+     {
+      "ja": "前より、日本が好きになりました。",
+      "vi": "Em thích Nhật hơn trước."
+     }
+    ],
+    "pattern": "Vてきた",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "日本へ行ったら、どこを訪れたいですか。どうしてですか。",
+    "vi": "Nếu đi Nhật em muốn thăm nơi nào? Vì sao?",
+    "tips": [
+     {
+      "ja": "京都を訪れたいです。",
+      "vi": "Em muốn thăm Kyoto."
+     },
+     {
+      "ja": "景観が美しいからです。",
+      "vi": "Vì cảnh quan đẹp."
+     },
+     {
+      "ja": "京都のような古い町が好きです。",
+      "vi": "Em thích phố cổ như Kyoto."
+     }
+    ],
+    "pattern": "N1のようなN2",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "日本の悪いイメージは何かありますか。",
+    "vi": "Em có ấn tượng chưa tốt nào về Nhật không?",
+    "tips": [
+     {
+      "ja": "物価が高いイメージがあります。",
+      "vi": "Em có ấn tượng giá cả đắt đỏ."
+     },
+     {
+      "ja": "ベトナムほど安くないからです。",
+      "vi": "Vì không rẻ như Việt Nam."
+     },
+     {
+      "ja": "でも、サービスはとてもいいです。",
+      "vi": "Nhưng dịch vụ rất tốt."
+     }
+    ],
+    "pattern": "XはYほど〜ない",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "日本で留学したり働いたりしたいですか。どうしてですか。",
+    "vi": "Em có muốn du học hay làm việc ở Nhật không? Vì sao?",
+    "tips": [
+     {
+      "ja": "はい、日本で働いてみたいです。",
+      "vi": "Có, em muốn thử làm việc ở Nhật."
+     },
+     {
+      "ja": "技術が進んでいて、治安もいいからです。",
+      "vi": "Vì kỹ thuật tiên tiến, an ninh cũng tốt."
+     },
+     {
+      "ja": "でも、物価はベトナムよりずっと高いそうです。",
+      "vi": "Nhưng nghe nói giá cả cao hơn Việt Nam nhiều."
+     }
+    ],
+    "pattern": "技術が進む・治安がいい",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本にどんなイメージを持っていますか。",
+    "vi": "Bạn có ấn tượng gì về nước Nhật?",
+    "tips": [
+     {
+      "ja": "日本人は礼儀正しいというイメージを持っています。",
+      "vi": "Tôi có ấn tượng người Nhật lễ phép."
+     },
+     {
+      "ja": "いつもきちんと挨拶をするからです。",
+      "vi": "Vì họ luôn chào hỏi đàng hoàng."
+     },
+     {
+      "ja": "それに加えて、治安がいいと聞きました。",
+      "vi": "Thêm vào đó tôi nghe nói an ninh tốt."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "あなたの町は住みやすいですか。",
+    "vi": "Nơi bạn sống có dễ sống không?",
+    "tips": [
+     {
+      "ja": "はい、とても住みやすいです。",
+      "vi": "Có, rất dễ sống."
+     },
+     {
+      "ja": "物価が安くて、店も多いからです。",
+      "vi": "Vì giá cả rẻ và nhiều cửa hàng."
+     },
+     {
+      "ja": "家の近くに、大きい公園のような静かな所もあります。",
+      "vi": "Gần nhà còn có chỗ yên tĩnh như công viên lớn."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、あまり住みやすくないです。道が込んでいるからです。",
+     "vi": "Không dễ sống lắm. Vì đường đông."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "あなたの町は、これからどう変わっていくと思いますか。",
+    "vi": "Theo bạn sắp tới nơi bạn sống sẽ thay đổi thế nào?",
+    "tips": [
+     {
+      "ja": "もっとにぎやかになっていくと思います。",
+      "vi": "Tôi nghĩ sẽ ngày càng nhộn nhịp."
+     },
+     {
+      "ja": "最近、新しいビルが増えてきたからです。",
+      "vi": "Vì gần đây nhà cao tầng mới tăng lên."
+     },
+     {
+      "ja": "地下鉄もできて、交通が便利になっていくでしょう。",
+      "vi": "Có cả tàu điện ngầm, giao thông chắc sẽ tiện dần."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本とベトナムと、どちらが暑いと思いますか。",
+    "vi": "Theo bạn Nhật và Việt Nam nước nào nóng hơn?",
+    "tips": [
+     {
+      "ja": "ベトナムのほうが暑いと思います。",
+      "vi": "Tôi nghĩ Việt Nam nóng hơn."
+     },
+     {
+      "ja": "南は一年中夏のようだからです。",
+      "vi": "Vì miền Nam quanh năm như mùa hè."
+     },
+     {
+      "ja": "冬も、ハノイは日本ほど寒くないです。",
+      "vi": "Mùa đông Hà Nội cũng không lạnh bằng Nhật."
+     }
+    ],
+    "pattern": "XはYほど〜ない",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "ベトナムで、外国人にすすめたい観光地はどこですか。",
+    "vi": "Bạn muốn giới thiệu địa điểm du lịch nào ở Việt Nam cho người nước ngoài?",
+    "tips": [
+     {
+      "ja": "ハロン湾をすすめたいです。",
+      "vi": "Tôi muốn giới thiệu vịnh Hạ Long."
+     },
+     {
+      "ja": "景観がとても美しいからです。",
+      "vi": "Vì cảnh quan rất đẹp."
+     },
+     {
+      "ja": "世界遺産に登録されて、訪れる人が増えてきました。",
+      "vi": "Đã được công nhận di sản thế giới, khách đến ngày càng tăng."
+     }
+    ],
+    "pattern": "Vてきた",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "季節の中で、いつが一番好きですか。",
+    "vi": "Trong các mùa bạn thích mùa nào nhất?",
+    "tips": [
+     {
+      "ja": "秋が一番好きです。",
+      "vi": "Tôi thích mùa thu nhất."
+     },
+     {
+      "ja": "夏ほど暑くなくて、気持ちがいいからです。",
+      "vi": "Vì không nóng bằng mùa hè, dễ chịu."
+     },
+     {
+      "ja": "秋は、よく友だちと散歩に行きます。",
+      "vi": "Mùa thu tôi hay đi dạo với bạn."
+     }
+    ],
+    "pattern": "〜で〜が一番・ほど〜ない",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本食の中で、何が好きですか。",
+    "vi": "Trong các món Nhật bạn thích món gì?",
+    "tips": [
+     {
+      "ja": "すしのような魚の料理が好きです。",
+      "vi": "Tôi thích món cá như sushi."
+     },
+     {
+      "ja": "新鮮で、カロリーも低いからです。",
+      "vi": "Vì tươi và ít calo."
+     },
+     {
+      "ja": "先月、回転ずしで10皿も食べました。",
+      "vi": "Tháng trước tôi ăn tận 10 đĩa ở quán sushi băng chuyền."
+     }
+    ],
+    "pattern": "N1のようなN2",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "title": "睡眠",
+  "vi": "Giấc ngủ",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "寝られない時がありますか。",
+     "vi": "Có lúc nào bạn không ngủ được không?",
+     "tips": [
+      {
+       "ja": "はい、時々あります。",
+       "vi": "Có, thỉnh thoảng."
+      },
+      {
+       "ja": "試験の前は、心配だからです。",
+       "vi": "Vì trước kỳ thi tôi lo."
+      },
+      {
+       "ja": "夜中に目が覚めることもあります。",
+       "vi": "Cũng có khi nửa đêm tỉnh giấc."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、ありません。昼間、体を動かしているからです。",
+      "vi": "Không. Vì ban ngày tôi vận động."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "寝られない時、どんなことをしていますか。",
+     "vi": "Khi không ngủ được bạn làm gì?",
+     "tips": [
+      {
+       "ja": "音楽を聞いています。",
+       "vi": "Tôi nghe nhạc."
+      },
+      {
+       "ja": "気持ちが楽になるからです。",
+       "vi": "Vì tâm trạng thoải mái hơn."
+      },
+      {
+       "ja": "本を読むこともあります。",
+       "vi": "Cũng có khi tôi đọc sách."
+      }
+     ],
+     "src": "Sách, phần mở bài hoặc viết văn"
+    }
+   },
+   {
+    "yesno": {
+     "q": "昨日の夜、よく寝られましたか。",
+     "vi": "Tối qua bạn ngủ ngon không?",
+     "tips": [
+      {
+       "ja": "はい、よく寝られました。",
+       "vi": "Có, tôi ngủ ngon."
+      },
+      {
+       "ja": "とても疲れていたからです。",
+       "vi": "Vì rất mệt."
+      },
+      {
+       "ja": "人は疲れれば、眠くなるものです。",
+       "vi": "Người ta mệt thì sẽ buồn ngủ."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、寝られませんでした。遅くまで勉強していたからです。",
+      "vi": "Không. Vì học đến khuya."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "よく寝られる一番いい方法は、どんなことですか。",
+     "vi": "Cách tốt nhất để ngủ ngon là gì?",
+     "tips": [
+      {
+       "ja": "昼間、十分に体を動かすことです。",
+       "vi": "Là vận động đủ vào ban ngày."
+      },
+      {
+       "ja": "疲れれば、自然に眠くなるからです。",
+       "vi": "Vì mệt thì tự nhiên buồn ngủ."
+      },
+      {
+       "ja": "私は、毎日30分歩いています。",
+       "vi": "Tôi đi bộ 30 phút mỗi ngày."
+      }
+     ],
+     "src": "Theo chủ đề bài đọc"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "毎晩、何時ごろ寝ていますか。",
+    "vi": "Mỗi tối bạn ngủ lúc mấy giờ?",
+    "tips": [
+     {
+      "ja": "12時ごろ寝ています。",
+      "vi": "Tôi ngủ khoảng 12 giờ."
+     },
+     {
+      "ja": "宿題が多いからです。",
+      "vi": "Vì nhiều bài tập."
+     },
+     {
+      "ja": "試験の前は、1時過ぎに寝ます。",
+      "vi": "Trước kỳ thi tôi ngủ sau 1 giờ."
+     }
+    ],
+    "pattern": "〜過ぎ",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "毎日、何時間ぐらい寝たいですか。",
+    "vi": "Mỗi ngày bạn muốn ngủ mấy tiếng?",
+    "tips": [
+     {
+      "ja": "8時間ぐらい寝たいです。",
+      "vi": "Tôi muốn ngủ khoảng 8 tiếng."
+     },
+     {
+      "ja": "今は6時間で、十分ではないからです。",
+      "vi": "Vì giờ ngủ 6 tiếng là không đủ."
+     },
+     {
+      "ja": "週末は、10時間も寝ます。",
+      "vi": "Cuối tuần tôi ngủ tận 10 tiếng."
+     }
+    ],
+    "pattern": "十分",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "睡眠時間が減っている原因は何だと思いますか。",
+    "vi": "Theo bạn nguyên nhân thời gian ngủ giảm là gì?",
+    "tips": [
+     {
+      "ja": "夜遅くまで活動することが原因です。",
+      "vi": "Là do hoạt động đến khuya."
+     },
+     {
+      "ja": "仕事や勉強が忙しいからです。",
+      "vi": "Vì công việc, học tập bận rộn."
+     },
+     {
+      "ja": "通勤時間の長さも原因です。",
+      "vi": "Thời gian đi làm dài cũng là nguyên nhân."
+     }
+    ],
+    "pattern": "A／Naさ",
+    "src": "Theo chủ đề bài đọc"
+   },
+   {
+    "q": "忙しい学生でも、毎日8時間寝るべきだと思いますか。",
+    "vi": "Sinh viên bận có nên ngủ đủ 8 tiếng mỗi ngày không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "寝ないと、体の不調が起きるからです。",
+      "vi": "Vì không ngủ thì cơ thể mệt mỏi."
+     },
+     {
+      "ja": "でも、試験の前は難しいです。",
+      "vi": "Nhưng trước kỳ thi thì khó."
+     }
+    ],
+    "pattern": "体の不調",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "試験の前に、寝ないで勉強するのは、いいことだと思いますか。",
+    "vi": "Thức trắng học trước kỳ thi có tốt không?",
+    "tips": [
+     {
+      "ja": "いいえ、よくないと思います。",
+      "vi": "Không, tôi nghĩ không tốt."
+     },
+     {
+      "ja": "試験の時、眠くなるからです。",
+      "vi": "Vì lúc thi sẽ buồn ngủ."
+     },
+     {
+      "ja": "前の日は、早く寝たほうがいいです。",
+      "vi": "Hôm trước nên ngủ sớm."
+     }
+    ],
+    "pattern": "〜からです",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "昼寝の習慣を、どう思いますか。",
+    "vi": "Em nghĩ sao về thói quen ngủ trưa?",
+    "tips": [
+     {
+      "ja": "いい習慣だと思います。",
+      "vi": "Em nghĩ là thói quen tốt."
+     },
+     {
+      "ja": "少し寝ると、元気になるからです。",
+      "vi": "Vì ngủ một chút là khỏe lại."
+     },
+     {
+      "ja": "ベトナムでは、昼寝をする人が多いです。",
+      "vi": "Ở Việt Nam nhiều người ngủ trưa."
+     }
+    ],
+    "pattern": "睡眠",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "大学生になってから、睡眠時間はどう変わりましたか。",
+    "vi": "Từ khi thành sinh viên, thời gian ngủ của em thay đổi thế nào?",
+    "tips": [
+     {
+      "ja": "高校の時より、短くなってきました。",
+      "vi": "Ngắn dần so với hồi cấp ba."
+     },
+     {
+      "ja": "宿題が多く、アルバイトもあるからです。",
+      "vi": "Vì nhiều bài tập và còn làm thêm."
+     },
+     {
+      "ja": "忙しい時は、4時間しか寝られません。",
+      "vi": "Lúc bận em chỉ ngủ được 4 tiếng."
+     }
+    ],
+    "pattern": "連用中止（多く、〜）",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "授業中に眠くなったら、どうしますか。",
+    "vi": "Nếu buồn ngủ trong giờ học, em làm gì?",
+    "tips": [
+     {
+      "ja": "冷たい水を飲んだり、体を少し動かしたりします。",
+      "vi": "Em uống nước lạnh hoặc cử động người một chút."
+     },
+     {
+      "ja": "そうすれば、目が覚めるからです。",
+      "vi": "Vì làm vậy sẽ tỉnh ngủ."
+     },
+     {
+      "ja": "昼休みに15分ぐらい寝るのも、いい方法です。",
+      "vi": "Ngủ khoảng 15 phút giờ nghỉ trưa cũng là cách hay."
+     }
+    ],
+    "pattern": "目が覚める・体を動かす",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "昼寝の習慣をどう思いますか。",
+    "vi": "Em nghĩ sao về thói quen ngủ trưa?",
+    "tips": [
+     {
+      "ja": "とてもいい習慣だと思います。",
+      "vi": "Em nghĩ là thói quen rất tốt."
+     },
+     {
+      "ja": "短く寝るだけで、元気になるからです。",
+      "vi": "Vì chỉ ngủ một chút là khỏe lại."
+     },
+     {
+      "ja": "ベトナムでは、学校や会社でも昼寝をする人が多いです。",
+      "vi": "Ở Việt Nam nhiều người ngủ trưa cả ở trường và công ty."
+     }
+    ],
+    "pattern": "睡眠・習慣",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "寝られない時、どうしたらいいと思いますか。",
+    "vi": "Theo bạn khi không ngủ được nên làm gì?",
+    "tips": [
+     {
+      "ja": "静かな音楽を聞いたらいいと思います。",
+      "vi": "Tôi nghĩ nên nghe nhạc nhẹ."
+     },
+     {
+      "ja": "気持ちが楽になるからです。",
+      "vi": "Vì tâm trạng sẽ thoải mái."
+     },
+     {
+      "ja": "スマホの明るさは、睡眠によくないということです。",
+      "vi": "Nghe nói độ sáng điện thoại không tốt cho giấc ngủ."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "今、ストレスがありますか。",
+    "vi": "Hiện bạn có bị căng thẳng không?",
+    "tips": [
+     {
+      "ja": "はい、少しあります。",
+      "vi": "Có, một chút."
+     },
+     {
+      "ja": "試験が近く、宿題も多いからです。",
+      "vi": "Vì sắp thi, bài tập cũng nhiều."
+     },
+     {
+      "ja": "忙しい時は、ストレスがたまるものです。",
+      "vi": "Lúc bận thì ai cũng tích tụ căng thẳng."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、ありません。毎日楽しいからです。",
+     "vi": "Không. Vì ngày nào cũng vui."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "ストレスを減らすために、どんなことをしたらいいですか。",
+    "vi": "Để giảm căng thẳng nên làm gì?",
+    "tips": [
+     {
+      "ja": "友だちと話したらいいと思います。",
+      "vi": "Tôi nghĩ nên nói chuyện với bạn."
+     },
+     {
+      "ja": "話すと、気持ちが軽くなるものだからです。",
+      "vi": "Vì nói ra thì lòng nhẹ hơn."
+     },
+     {
+      "ja": "私は週末に友だちと会い、カラオケにも行きます。",
+      "vi": "Cuối tuần tôi gặp bạn bè và đi cả karaoke."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "毎日、何時間ぐらい寝ていますか。それは十分ですか。",
+    "vi": "Mỗi ngày bạn ngủ mấy tiếng? Có đủ không?",
+    "tips": [
+     {
+      "ja": "6時間ぐらいですが、十分ではありません。",
+      "vi": "Khoảng 6 tiếng, nhưng không đủ."
+     },
+     {
+      "ja": "宿題が多く、寝るのが遅いからです。",
+      "vi": "Vì bài tập nhiều nên ngủ muộn."
+     },
+     {
+      "ja": "週末は9時間も寝ることがあります。",
+      "vi": "Cuối tuần có khi tôi ngủ tận 9 tiếng."
+     }
+    ],
+    "pattern": "連用中止（多く、〜）",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "今住んでいる所のよさは何ですか。",
+    "vi": "Điểm tốt của chỗ bạn đang ở là gì?",
+    "tips": [
+     {
+      "ja": "よさは、便利さです。",
+      "vi": "Điểm tốt là sự tiện lợi."
+     },
+     {
+      "ja": "大学に近く、歩いて10分だからです。",
+      "vi": "Vì gần trường, đi bộ 10 phút."
+     },
+     {
+      "ja": "広さはあまりありませんが、とても静かです。",
+      "vi": "Không rộng lắm nhưng rất yên tĩnh."
+     }
+    ],
+    "pattern": "A／Naさ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "あなたの将来の夢は何ですか。",
+    "vi": "Ước mơ tương lai của bạn là gì?",
+    "tips": [
+     {
+      "ja": "私の夢は、自分の会社を作ることです。",
+      "vi": "Ước mơ của tôi là lập công ty riêng."
+     },
+     {
+      "ja": "新しいアプリを開発したいからです。",
+      "vi": "Vì tôi muốn phát triển ứng dụng mới."
+     },
+     {
+      "ja": "そのために、今プログラミングを勉強しています。",
+      "vi": "Vì thế hiện tôi đang học lập trình."
+     }
+    ],
+    "pattern": "〜ことだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "うれしかったことを一つ話してください。",
+    "vi": "Hãy kể một chuyện khiến bạn vui.",
+    "tips": [
+     {
+      "ja": "うれしかったことは、大学に合格したことです。",
+      "vi": "Chuyện vui là tôi đỗ đại học."
+     },
+     {
+      "ja": "毎日遅くまで勉強したからです。",
+      "vi": "Vì ngày nào tôi cũng học đến khuya."
+     },
+     {
+      "ja": "うれしいことは、ずっと忘れないものです。",
+      "vi": "Chuyện vui thì người ta không bao giờ quên."
+     }
+    ],
+    "pattern": "もの・こと",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "title": "日本人の発明",
+  "vi": "Phát minh của người Nhật",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "カラオケがどこの国で発明されたか、知っていますか。",
+     "vi": "Bạn có biết karaoke được phát minh ở nước nào không?",
+     "tips": [
+      {
+       "ja": "はい、知っています。日本です。",
+       "vi": "Có. Là Nhật Bản."
+      },
+      {
+       "ja": "本で読んだことがあるからです。",
+       "vi": "Vì tôi từng đọc trong sách."
+      },
+      {
+       "ja": "カラオケは日本人によって発明されました。",
+       "vi": "Karaoke được người Nhật phát minh."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、知りませんでした。日本だと聞いて、びっくりしました。",
+      "vi": "Không, tôi không biết. Nghe là Nhật, tôi bất ngờ."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "家で、よくカラオケをしたり、歌を歌ったりしますか。",
+     "vi": "Ở nhà bạn có hay hát karaoke không?",
+     "tips": [
+      {
+       "ja": "はい、時々します。",
+       "vi": "Có, thỉnh thoảng."
+      },
+      {
+       "ja": "歌うと、楽しくなるからです。",
+       "vi": "Vì hát thì thấy vui."
+      },
+      {
+       "ja": "誕生日に、友だちとカラオケに行きます。",
+       "vi": "Sinh nhật tôi đi karaoke với bạn."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   },
+   {
+    "yesno": {
+     "q": "日本の発明品を、毎日の生活で使っていますか。",
+     "vi": "Hằng ngày em có dùng thứ do Nhật phát minh không?",
+     "tips": [
+      {
+       "ja": "はい、使っています。",
+       "vi": "Có, em dùng."
+      },
+      {
+       "ja": "便利だからです。",
+       "vi": "Vì tiện lợi."
+      },
+      {
+       "ja": "例えば、毎日シャープペンシルを使います。",
+       "vi": "Ví dụ ngày nào em cũng dùng bút chì kim."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、あまり使っていません。どれが日本の発明か、知らないからです。",
+      "vi": "Không mấy. Vì không biết thứ nào là của Nhật phát minh."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "生活の中で、一番便利な発明は何だと思いますか。",
+     "vi": "Phát minh tiện lợi nhất trong đời sống là gì?",
+     "tips": [
+      {
+       "ja": "スマホだと思います。",
+       "vi": "Tôi nghĩ là điện thoại thông minh."
+      },
+      {
+       "ja": "どこでも連絡できるからです。",
+       "vi": "Vì ở đâu cũng liên lạc được."
+      },
+      {
+       "ja": "勉強のためにも使っています。",
+       "vi": "Tôi cũng dùng để học."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "あなたの国で発明された物は何ですか。",
+    "vi": "Thứ gì được phát minh ở nước bạn?",
+    "tips": [
+     {
+      "ja": "「米ATM」です。",
+      "vi": "Là \"ATM gạo\"."
+     },
+     {
+      "ja": "困っている人のために作られました。",
+      "vi": "Nó được làm cho người gặp khó khăn."
+     },
+     {
+      "ja": "2020年に、ベトナム人によって発明されました。",
+      "vi": "Được người Việt phát minh năm 2020."
+     }
+    ],
+    "pattern": "Nによって + 受身",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "インスタントコーヒーやインスタントラーメンを、よく利用しますか。",
+    "vi": "Bạn có hay dùng cà phê hòa tan hay mì ăn liền không?",
+    "tips": [
+     {
+      "ja": "はい、よく利用します。",
+      "vi": "Có, tôi hay dùng."
+     },
+     {
+      "ja": "安くて、すぐできるからです。",
+      "vi": "Vì rẻ và làm nhanh."
+     },
+     {
+      "ja": "試験の前は、毎日コーヒーを飲みます。",
+      "vi": "Trước kỳ thi ngày nào tôi cũng uống cà phê."
+     }
+    ],
+    "pattern": "手軽に",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "新しい物を発明するために、何が大切だと思いますか。",
+    "vi": "Theo bạn để phát minh ra thứ mới, điều gì quan trọng?",
+    "tips": [
+     {
+      "ja": "失敗しても、やめないことです。",
+      "vi": "Là dù thất bại cũng không bỏ."
+     },
+     {
+      "ja": "新しい物は、すぐにできないからです。",
+      "vi": "Vì thứ mới không làm được ngay."
+     },
+     {
+      "ja": "困っている人の話を聞くことも大切です。",
+      "vi": "Lắng nghe người gặp khó cũng quan trọng."
+     }
+    ],
+    "pattern": "〜ため（目的）",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "何かを発明したら、必ず特許を取るべきだと思いますか。",
+    "vi": "Phát minh ra gì đó thì có nhất định nên lấy bằng sáng chế không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "取らないと、名前を忘れられてしまうからです。",
+      "vi": "Vì không lấy thì tên tuổi bị quên mất."
+     },
+     {
+      "ja": "特許があれば、お金ももらえます。",
+      "vi": "Có bằng sáng chế thì còn nhận được tiền."
+     }
+    ],
+    "pattern": "特許を取る",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "どんな物を発明したいですか。",
+    "vi": "Bạn muốn phát minh ra thứ gì?",
+    "tips": [
+     {
+      "ja": "家事をするロボットです。",
+      "vi": "Robot làm việc nhà."
+     },
+     {
+      "ja": "母がいつも忙しいからです。",
+      "vi": "Vì mẹ tôi lúc nào cũng bận."
+     },
+     {
+      "ja": "家族のために作りたいです。",
+      "vi": "Tôi muốn làm vì gia đình."
+     }
+    ],
+    "pattern": "〜ため（目的）",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "IT学生として、どんなアプリを作ってみたいですか。",
+    "vi": "Là sinh viên IT, em muốn thử làm ứng dụng gì?",
+    "tips": [
+     {
+      "ja": "日本語を勉強するアプリです。",
+      "vi": "Ứng dụng học tiếng Nhật."
+     },
+     {
+      "ja": "漢字を覚えるのが大変だからです。",
+      "vi": "Vì nhớ chữ Hán rất vất vả."
+     },
+     {
+      "ja": "友だちにも使って欲しいです。",
+      "vi": "Em muốn bạn bè cũng dùng."
+     }
+    ],
+    "pattern": "開発する",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "その発明がなかったら、生活はどうなると思いますか。",
+    "vi": "Nếu không có những phát minh đó, cuộc sống sẽ ra sao?",
+    "tips": [
+     {
+      "ja": "とても不便になると思います。",
+      "vi": "Em nghĩ sẽ rất bất tiện."
+     },
+     {
+      "ja": "料理や勉強に、もっと時間がかかるからです。",
+      "vi": "Vì nấu ăn, học tập sẽ mất nhiều thời gian hơn."
+     },
+     {
+      "ja": "忙しい学生は、特に困るでしょう。",
+      "vi": "Sinh viên bận rộn chắc sẽ đặc biệt khó khăn."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "IT学生として、どんなアプリやロボットを作ってみたいですか。",
+    "vi": "Là sinh viên IT, em muốn thử làm ứng dụng hay robot gì?",
+    "tips": [
+     {
+      "ja": "日本語の会話を練習するアプリを作りたいです。",
+      "vi": "Em muốn làm ứng dụng luyện hội thoại tiếng Nhật."
+     },
+     {
+      "ja": "話す練習をする相手がいないため、困っているからです。",
+      "vi": "Vì em gặp khó do không có người luyện nói cùng."
+     },
+     {
+      "ja": "できたら、多くの学生に使って欲しいです。",
+      "vi": "Nếu làm được, em mong nhiều sinh viên dùng."
+     }
+    ],
+    "pattern": "開発・〜ため",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "発明する人には、何が一番大切だと思いますか。",
+    "vi": "Theo em với người phát minh, điều gì quan trọng nhất?",
+    "tips": [
+     {
+      "ja": "何回失敗しても、やめないことだと思います。",
+      "vi": "Em nghĩ là dù thất bại bao nhiêu lần cũng không bỏ."
+     },
+     {
+      "ja": "新しい物は、すぐにはできないからです。",
+      "vi": "Vì thứ mới không thể làm được ngay."
+     },
+     {
+      "ja": "それから、困っている人のために考えることも大切です。",
+      "vi": "Suy nghĩ vì người đang gặp khó cũng quan trọng."
+     }
+    ],
+    "pattern": "〜ため（目的）",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "発明には、悪い点もあると思いますか。",
+    "vi": "Em có nghĩ phát minh cũng có mặt xấu không?",
+    "tips": [
+     {
+      "ja": "はい、あると思います。",
+      "vi": "Có, em nghĩ là có."
+     },
+     {
+      "ja": "便利な物は、使い方によって危険になるからです。",
+      "vi": "Vì đồ tiện lợi có thể nguy hiểm tùy cách dùng."
+     },
+     {
+      "ja": "例えば、ダイナマイトは戦争にも使われました。",
+      "vi": "Ví dụ thuốc nổ cũng từng được dùng trong chiến tranh."
+     }
+    ],
+    "pattern": "Nによって・ダイナマイト",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "ベトナム人が発明した物を、一つ紹介してください。",
+    "vi": "Hãy giới thiệu một thứ do người Việt Nam phát minh.",
+    "tips": [
+     {
+      "ja": "「米ATM」を紹介します。",
+      "vi": "Em xin giới thiệu \"ATM gạo\"."
+     },
+     {
+      "ja": "2020年に、困っている人のために作られました。",
+      "vi": "Nó được làm năm 2020 cho người gặp khó khăn."
+     },
+     {
+      "ja": "ベトナム人によって発明された、無料で米が出る機械です。",
+      "vi": "Là chiếc máy nhả gạo miễn phí do người Việt phát minh."
+     }
+    ],
+    "pattern": "Nによって + 受身",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本人が発明した物を知っていますか。",
+    "vi": "Bạn có biết thứ gì do người Nhật phát minh không?",
+    "tips": [
+     {
+      "ja": "はい、カラオケを知っています。",
+      "vi": "Có, tôi biết karaoke."
+     },
+     {
+      "ja": "ベトナムでも人気があるからです。",
+      "vi": "Vì ở Việt Nam cũng được ưa chuộng."
+     },
+     {
+      "ja": "カラオケは日本人によって発明されました。",
+      "vi": "Karaoke được người Nhật phát minh."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、あまり知りません。勉強したことがないからです。",
+     "vi": "Không, tôi không biết mấy. Vì chưa từng học."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "最近、何か失敗したことがありますか。",
+    "vi": "Gần đây bạn có mắc lỗi gì không?",
+    "tips": [
+     {
+      "ja": "はい、あります。",
+      "vi": "Có."
+     },
+     {
+      "ja": "朝、慌てていたためです。",
+      "vi": "Vì buổi sáng tôi vội quá."
+     },
+     {
+      "ja": "電気をつけたまま、出かけてしまいました。",
+      "vi": "Tôi đã đi ra ngoài mà để đèn sáng."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、ありません。いつもよく確認しているからです。",
+     "vi": "Không. Vì tôi luôn kiểm tra kỹ."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "失敗しないために、どんなことに気をつけたらいいですか。",
+    "vi": "Để không mắc lỗi thì nên chú ý điều gì?",
+    "tips": [
+     {
+      "ja": "前の日に準備しておいたらいいです。",
+      "vi": "Nên chuẩn bị từ hôm trước."
+     },
+     {
+      "ja": "急ぐと、忘れ物をしてしまうからです。",
+      "vi": "Vì vội thì sẽ quên đồ."
+     },
+     {
+      "ja": "例えば、大切なことはノートに書いておきます。",
+      "vi": "Ví dụ, việc quan trọng thì ghi sẵn vào vở."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "今、後悔していることは何ですか。",
+    "vi": "Bạn đang hối hận điều gì?",
+    "tips": [
+     {
+      "ja": "高校の時、英語を勉強しなかったことです。",
+      "vi": "Là hồi cấp ba không học tiếng Anh."
+     },
+     {
+      "ja": "そのため、今英語に苦労しています。",
+      "vi": "Vì thế giờ tôi vất vả với tiếng Anh."
+     },
+     {
+      "ja": "だから、今は毎日単語を10個覚えています。",
+      "vi": "Nên giờ mỗi ngày tôi học 10 từ."
+     }
+    ],
+    "pattern": "〜ため（原因）",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "将来のために、今何をしていますか。",
+    "vi": "Vì tương lai, hiện bạn đang làm gì?",
+    "tips": [
+     {
+      "ja": "日本語の資格を取るために、勉強しています。",
+      "vi": "Tôi đang học để lấy chứng chỉ tiếng Nhật."
+     },
+     {
+      "ja": "日本の企業で働きたいからです。",
+      "vi": "Vì muốn làm ở doanh nghiệp Nhật."
+     },
+     {
+      "ja": "来年、N3の試験を受けるつもりです。",
+      "vi": "Sang năm tôi định thi N3."
+     }
+    ],
+    "pattern": "〜ため（目的）",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本の家で、してはいけないことは何ですか。",
+    "vi": "Ở nhà Nhật không được làm gì?",
+    "tips": [
+     {
+      "ja": "靴をはいたまま、入ってはいけません。",
+      "vi": "Không được đi giày vào nhà."
+     },
+     {
+      "ja": "家の中が汚れるからです。",
+      "vi": "Vì trong nhà sẽ bẩn."
+     },
+     {
+      "ja": "ベトナムでも、靴を脱ぐ家が多いです。",
+      "vi": "Ở Việt Nam cũng nhiều nhà cởi giày."
+     }
+    ],
+    "pattern": "〜まま",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "title": "リサイクルとフリーマーケット",
+  "vi": "Tái chế và chợ đồ cũ",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "フリーマーケットを利用したことがありますか。",
+     "vi": "Bạn đã từng dùng chợ đồ cũ chưa?",
+     "tips": [
+      {
+       "ja": "はい、あります。",
+       "vi": "Có."
+      },
+      {
+       "ja": "店で買うより、ずっと安いからです。",
+       "vi": "Vì rẻ hơn hẳn mua ở cửa hàng."
+      },
+      {
+       "ja": "大学で、本を買いました。",
+       "vi": "Tôi mua sách ở trường."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、ありません。近くにないからです。",
+      "vi": "Chưa. Vì gần đây không có."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "フリーマーケットのいいところは、どんなところですか。",
+     "vi": "Điểm hay của chợ đồ cũ là gì?",
+     "tips": [
+      {
+       "ja": "安く買えるところです。",
+       "vi": "Là mua được rẻ."
+      },
+      {
+       "ja": "古いといっても、まだ十分使えるからです。",
+       "vi": "Vì nói là cũ nhưng vẫn dùng tốt."
+      },
+      {
+       "ja": "リサイクルもできます。",
+       "vi": "Còn tái chế được nữa."
+      }
+     ],
+     "src": "Theo chủ đề bài đọc"
+    }
+   },
+   {
+    "yesno": {
+     "q": "環境のために、何かしていますか。",
+     "vi": "Bạn có làm gì vì môi trường không?",
+     "tips": [
+      {
+       "ja": "はい、しています。",
+       "vi": "Có."
+      },
+      {
+       "ja": "地球の温暖化が問題になっているからです。",
+       "vi": "Vì Trái Đất nóng lên đang là vấn đề."
+      },
+      {
+       "ja": "ペットボトルをリサイクルに出しています。",
+       "vi": "Tôi mang chai nhựa đi tái chế."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、していません。方法がよくわからないからです。",
+      "vi": "Chưa. Vì chưa rõ cách làm."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "環境のために、ほかの人に何をして欲しいですか。",
+     "vi": "Vì môi trường, bạn muốn người khác làm gì?",
+     "tips": [
+      {
+       "ja": "ごみを捨てないで欲しいです。",
+       "vi": "Tôi muốn mọi người đừng vứt rác."
+      },
+      {
+       "ja": "町が汚くなるからです。",
+       "vi": "Vì phố sẽ bẩn."
+      },
+      {
+       "ja": "物を大切に使って欲しいです。",
+       "vi": "Tôi muốn mọi người giữ gìn đồ."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "フリーマーケットを知っていますか。どんな所ですか。",
+    "vi": "Bạn có biết chợ đồ cũ không? Là nơi thế nào?",
+    "tips": [
+     {
+      "ja": "はい、使わなくなった物を売る所です。",
+      "vi": "Có, là nơi bán đồ không dùng nữa."
+     },
+     {
+      "ja": "捨てるのは、もったいないからです。",
+      "vi": "Vì vứt đi thì phí."
+     },
+     {
+      "ja": "公園などでしています。",
+      "vi": "Tổ chức ở công viên chẳng hạn."
+     }
+    ],
+    "pattern": "もったいない",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "フリーマーケットでは、どんな物を売っていますか。",
+    "vi": "Ở chợ đồ cũ bán những gì?",
+    "tips": [
+     {
+      "ja": "着られなくなった服や、使わなくなった物です。",
+      "vi": "Quần áo không mặc vừa nữa và đồ không dùng nữa."
+     },
+     {
+      "ja": "まだ十分使えるからです。",
+      "vi": "Vì vẫn dùng tốt."
+     },
+     {
+      "ja": "私は、中古の本を買いたいです。",
+      "vi": "Tôi muốn mua sách cũ."
+     }
+    ],
+    "pattern": "中古・十分",
+    "src": "Theo chủ đề bài đọc"
+   },
+   {
+    "q": "要らなくなった物は、どうしていますか。",
+    "vi": "Đồ không cần nữa bạn xử lý thế nào?",
+    "tips": [
+     {
+      "ja": "友だちにあげています。",
+      "vi": "Tôi cho bạn bè."
+     },
+     {
+      "ja": "捨てるのは、もったいないからです。",
+      "vi": "Vì vứt đi thì phí."
+     },
+     {
+      "ja": "以前は、すぐ捨てたものです。",
+      "vi": "Trước đây tôi hay vứt ngay."
+     }
+    ],
+    "pattern": "Vたものだ",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "大学生になってから、どんなリサイクル活動をしましたか。",
+    "vi": "Từ khi là sinh viên, em đã tham gia hoạt động tái chế nào?",
+    "tips": [
+     {
+      "ja": "古い教科書を後輩にあげました。",
+      "vi": "Em cho các em khóa dưới sách giáo khoa cũ."
+     },
+     {
+      "ja": "捨てるのは、もったいないからです。",
+      "vi": "Vì vứt đi thì phí."
+     },
+     {
+      "ja": "古い服も、フリーマーケットで売りました。",
+      "vi": "Em cũng bán quần áo cũ ở chợ đồ cũ."
+     }
+    ],
+    "pattern": "もったいない",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "古くなった物でも、できるだけ長く使うべきだと思いますか。",
+    "vi": "Đồ cũ có nên dùng càng lâu càng tốt không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "ごみが減るからです。",
+      "vi": "Vì rác sẽ giảm."
+     },
+     {
+      "ja": "新しい物を買うより、直して使うほうがいいです。",
+      "vi": "Sửa để dùng tốt hơn mua mới."
+     }
+    ],
+    "pattern": "V1るよりV2るほうが",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "あなたの大学では、ごみをどう分けていますか。",
+    "vi": "Ở trường em phân loại rác thế nào?",
+    "tips": [
+     {
+      "ja": "ペットボトルと、ほかのごみに分けています。",
+      "vi": "Phân thành chai nhựa và rác khác."
+     },
+     {
+      "ja": "ペットボトルはリサイクルできるからです。",
+      "vi": "Vì chai nhựa tái chế được."
+     },
+     {
+      "ja": "でも、分けない学生もいます。",
+      "vi": "Nhưng cũng có sinh viên không phân loại."
+     }
+    ],
+    "pattern": "リサイクル",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "学生のあいだで、フリーマーケットをするのはいいことだと思いますか。",
+    "vi": "Em có nghĩ tổ chức chợ đồ cũ trong sinh viên là tốt không?",
+    "tips": [
+     {
+      "ja": "はい、とてもいいことだと思います。",
+      "vi": "Có, em nghĩ rất tốt."
+     },
+     {
+      "ja": "学生はお金が少ないので、安く買えると助かるからです。",
+      "vi": "Vì sinh viên ít tiền, mua được rẻ thì đỡ nhiều."
+     },
+     {
+      "ja": "捨てるより、ほかの人に使ってもらうほうがいいです。",
+      "vi": "Để người khác dùng tốt hơn là vứt đi."
+     }
+    ],
+    "pattern": "V1るよりV2るほうが",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "リサイクルをする人を増やすなら、どうしたらいいですか。",
+    "vi": "Nếu muốn nhiều người tái chế hơn thì nên làm gì?",
+    "tips": [
+     {
+      "ja": "増やすなら、学校で教えるのがいいと思います。",
+      "vi": "Muốn tăng thì em nghĩ nên dạy ở trường."
+     },
+     {
+      "ja": "子どもの時から習うと、習慣になるからです。",
+      "vi": "Vì học từ nhỏ thì thành thói quen."
+     },
+     {
+      "ja": "市も、リサイクルボックスをもっと置いて欲しいです。",
+      "vi": "Em cũng mong thành phố đặt thêm thùng tái chế."
+     }
+    ],
+    "pattern": "〜なら・Vて欲しい",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "昔のベトナム人は、物を大切に使っていたと思いますか。",
+    "vi": "Em có nghĩ người Việt ngày xưa dùng đồ rất tiết kiệm không?",
+    "tips": [
+     {
+      "ja": "はい、とても大切に使っていたと思います。",
+      "vi": "Có, em nghĩ họ rất giữ gìn."
+     },
+     {
+      "ja": "物が少なくて、簡単に買えなかったからです。",
+      "vi": "Vì đồ đạc ít, không dễ mua."
+     },
+     {
+      "ja": "祖母は、よく古い服を直して着たものです。",
+      "vi": "Bà em ngày xưa hay sửa quần áo cũ để mặc."
+     }
+    ],
+    "pattern": "Vたものだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "新しい物と中古の物と、どちらを買うほうがいいですか。",
+    "vi": "Mua đồ mới hay đồ cũ thì tốt hơn?",
+    "tips": [
+     {
+      "ja": "私は中古の物を買うほうがいいと思います。",
+      "vi": "Tôi nghĩ mua đồ cũ tốt hơn."
+     },
+     {
+      "ja": "安いし、環境にもいいからです。",
+      "vi": "Vì rẻ và cũng tốt cho môi trường."
+     },
+     {
+      "ja": "本を買うなら、中古で十分です。",
+      "vi": "Nếu mua sách thì đồ cũ là đủ."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "子どもの頃、よく何をしましたか。",
+    "vi": "Hồi nhỏ bạn hay làm gì?",
+    "tips": [
+     {
+      "ja": "よく友だちとサッカーをしたものです。",
+      "vi": "Tôi hay đá bóng với bạn."
+     },
+     {
+      "ja": "家の近くに、広い公園があったからです。",
+      "vi": "Vì gần nhà có công viên rộng."
+     },
+     {
+      "ja": "夏休みは、毎日暗くなるまで遊んだものです。",
+      "vi": "Nghỉ hè ngày nào cũng chơi đến tối."
+     }
+    ],
+    "pattern": "Vたものだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "ベトナムを旅行するなら、どこがいいですか。",
+    "vi": "Nếu du lịch Việt Nam thì nên đi đâu?",
+    "tips": [
+     {
+      "ja": "旅行するなら、ダナンがいいです。",
+      "vi": "Nếu du lịch thì Đà Nẵng hay."
+     },
+     {
+      "ja": "海がきれいで、食べ物もおいしいからです。",
+      "vi": "Vì biển đẹp, đồ ăn cũng ngon."
+     },
+     {
+      "ja": "夏に行くなら、前もってホテルを予約したほうがいいです。",
+      "vi": "Nếu đi mùa hè nên đặt khách sạn trước."
+     }
+    ],
+    "pattern": "〜なら",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "料理は、作るのと買うのと、どちらが好きですか。",
+    "vi": "Bạn thích nấu ăn hay mua đồ ăn?",
+    "tips": [
+     {
+      "ja": "買うより作るほうが好きです。",
+      "vi": "Tôi thích nấu hơn mua."
+     },
+     {
+      "ja": "好きな味にできるからです。",
+      "vi": "Vì làm được vị mình thích."
+     },
+     {
+      "ja": "作るといっても、簡単な料理だけです。",
+      "vi": "Nói là nấu nhưng chỉ món đơn giản."
+     }
+    ],
+    "pattern": "V1るよりV2るほうが",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "先生に、お願いしたいことがありますか。",
+    "vi": "Bạn có điều gì muốn nhờ thầy cô không?",
+    "tips": [
+     {
+      "ja": "はい、もう少しゆっくり話して欲しいです。",
+      "vi": "Có, tôi muốn thầy cô nói chậm hơn chút."
+     },
+     {
+      "ja": "まだ聞くのが苦手だからです。",
+      "vi": "Vì tôi còn kém nghe."
+     },
+     {
+      "ja": "試験の前には、宿題を増やさないで欲しいです。",
+      "vi": "Trước kỳ thi, mong đừng tăng bài tập."
+     }
+    ],
+    "pattern": "Vて欲しい・Vないで欲しい",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "title": "あいづち",
+  "vi": "Tiếng đệm",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "ベトナムにも、あいづちの習慣がありますか。",
+     "vi": "Ở Việt Nam cũng có thói quen nói đệm chứ?",
+     "tips": [
+      {
+       "ja": "はい、あります。",
+       "vi": "Có."
+      },
+      {
+       "ja": "聞いていることを伝えるためです。",
+       "vi": "Để cho biết mình đang nghe."
+      },
+      {
+       "ja": "「はい」と言ったり、うなずいたりします。",
+       "vi": "Chúng tôi nói \"vâng\" hoặc gật đầu."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、日本ほど多くないです。黙って聞く人もいるからです。",
+      "vi": "Không nhiều bằng Nhật. Vì có người im lặng nghe."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "日本人とベトナム人では、話の聞き方にどんな違いがあると思いますか。",
+     "vi": "Cách lắng nghe của người Nhật và người Việt khác nhau thế nào?",
+     "tips": [
+      {
+       "ja": "日本人のほうが、よくあいづちを打ちます。",
+       "vi": "Người Nhật hay nói đệm hơn."
+      },
+      {
+       "ja": "あいづちがないと、不安になるからです。",
+       "vi": "Vì không có tiếng đệm thì họ thấy lo."
+      },
+      {
+       "ja": "ベトナム人は、黙って聞くことがあります。",
+       "vi": "Người Việt có khi im lặng nghe."
+      }
+     ],
+     "src": "Tài liệu trên lớp"
+    }
+   },
+   {
+    "yesno": {
+     "q": "「あいづち」ということばを聞いたことがありますか。",
+     "vi": "Bạn đã nghe từ \"aizuchi\" chưa?",
+     "tips": [
+      {
+       "ja": "はい、授業で聞きました。",
+       "vi": "Có, tôi nghe trong giờ học."
+      },
+      {
+       "ja": "日本人の会話で、大切なことだからです。",
+       "vi": "Vì đó là điều quan trọng trong hội thoại của người Nhật."
+      },
+      {
+       "ja": "私も、先生と話す時、あいづちを打ちます。",
+       "vi": "Tôi cũng nói đệm khi nói chuyện với thầy cô."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、ありませんでした。この授業で初めて知りました。",
+      "vi": "Chưa. Tôi mới biết trong môn này."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "相手のあいづちがないと、どんな気持ちになりますか。",
+     "vi": "Đối phương không nói đệm thì bạn cảm thấy thế nào?",
+     "tips": [
+      {
+       "ja": "不安になります。",
+       "vi": "Tôi thấy lo."
+      },
+      {
+       "ja": "聞いているかどうか、わからないからです。",
+       "vi": "Vì không biết họ có nghe không."
+      },
+      {
+       "ja": "「聞いていますか」と確かめることがあります。",
+       "vi": "Có khi tôi hỏi lại \"bạn có nghe không\"."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "ほかの人が話しているとき、何と言ったり、どんな動作をしたりしますか。",
+    "vi": "Khi người khác nói, bạn thường nói gì, có cử chỉ gì?",
+    "tips": [
+     {
+      "ja": "「そうですか」と言って、うなずきます。",
+      "vi": "Tôi nói \"thế à\" và gật đầu."
+     },
+     {
+      "ja": "話を聞いていると伝えたいからです。",
+      "vi": "Vì muốn cho biết mình đang nghe."
+     },
+     {
+      "ja": "おもしろい話の時は、笑います。",
+      "vi": "Chuyện vui thì tôi cười."
+     }
+    ],
+    "pattern": "〜たり〜たり",
+    "src": "Tài liệu trên lớp"
+   },
+   {
+    "q": "あいづちを打つ人が多いほうが、話しやすいと思いますか。",
+    "vi": "Người nghe nói đệm nhiều thì có dễ nói chuyện hơn không?",
+    "tips": [
+     {
+      "ja": "はい、話しやすいと思います。",
+      "vi": "Có, tôi nghĩ dễ nói hơn."
+     },
+     {
+      "ja": "相手が聞いていると、わかるからです。",
+      "vi": "Vì biết là đối phương đang nghe."
+     },
+     {
+      "ja": "相手がずっと黙っていると、不安になります。",
+      "vi": "Đối phương cứ im lặng thì tôi thấy lo."
+     }
+    ],
+    "pattern": "不安になる",
+    "src": "Tài liệu trên lớp"
+   },
+   {
+    "q": "人の話を聞いて「はい」と言う時、いつも賛成していますか。",
+    "vi": "Khi nghe người khác và nói \"vâng\", bạn có luôn đồng ý không?",
+    "tips": [
+     {
+      "ja": "いいえ、いつも賛成しているわけではありません。",
+      "vi": "Không, không phải lúc nào cũng đồng ý."
+     },
+     {
+      "ja": "「聞いています」という意味で言うからです。",
+      "vi": "Vì tôi nói với nghĩa \"tôi đang nghe\"."
+     },
+     {
+      "ja": "違う意見の時は、後で言います。",
+      "vi": "Khi có ý kiến khác thì tôi nói sau."
+     }
+    ],
+    "pattern": "〜わけではない",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "日本人と話すとき、いつでもあいづちを打つべきだと思いますか。",
+    "vi": "Khi nói chuyện với người Nhật, lúc nào cũng nên nói đệm không?",
+    "tips": [
+     {
+      "ja": "はい、そう思います。",
+      "vi": "Có, tôi nghĩ vậy."
+     },
+     {
+      "ja": "打たないと、相手が不安になるからです。",
+      "vi": "Vì không nói đệm thì đối phương lo."
+     },
+     {
+      "ja": "でも、多すぎるのはよくないです。",
+      "vi": "Nhưng nhiều quá thì không tốt."
+     }
+    ],
+    "pattern": "Vるべきだ",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "友だちに誤解されたことがありますか。",
+    "vi": "Bạn đã từng bị bạn bè hiểu lầm chưa?",
+    "tips": [
+     {
+      "ja": "はい、あります。",
+      "vi": "Có."
+     },
+     {
+      "ja": "私がずっと黙っていたからです。",
+      "vi": "Vì tôi cứ im lặng."
+     },
+     {
+      "ja": "「怒っているの」と聞かれました。",
+      "vi": "Tôi bị hỏi \"giận à\"."
+     }
+    ],
+    "pattern": "誤解する",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "日本人の先生と話す時、あいづちを打っていますか。",
+    "vi": "Khi nói chuyện với giáo viên người Nhật, em có nói đệm không?",
+    "tips": [
+     {
+      "ja": "はい、打っています。",
+      "vi": "Có ạ."
+     },
+     {
+      "ja": "先生に、聞いていると伝えたいからです。",
+      "vi": "Vì muốn thầy cô biết em đang nghe."
+     },
+     {
+      "ja": "でも、わからない時は、黙ってしまいます。",
+      "vi": "Nhưng lúc không hiểu thì em im lặng mất."
+     }
+    ],
+    "pattern": "あいづちを打つ",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "general": true,
+    "q": "あいづちが多すぎるのは、いいことだと思いますか。",
+    "vi": "Em có nghĩ nói đệm quá nhiều là tốt không?",
+    "tips": [
+     {
+      "ja": "いいえ、いつもいいわけではないと思います。",
+      "vi": "Không, em nghĩ không phải lúc nào cũng tốt."
+     },
+     {
+      "ja": "相手が話しにくくなることがあるからです。",
+      "vi": "Vì có khi làm đối phương khó nói."
+     },
+     {
+      "ja": "相手が話しているあいだは、時々うなずけば十分です。",
+      "vi": "Trong lúc họ nói, thỉnh thoảng gật đầu là đủ."
+     }
+    ],
+    "pattern": "〜わけではない・〜あいだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本人の「はい」は、いつも「賛成です」という意味ですか。",
+    "vi": "\"はい\" của người Nhật có phải luôn nghĩa là \"tôi đồng ý\" không?",
+    "tips": [
+     {
+      "ja": "いいえ、いつも賛成しているわけではありません。",
+      "vi": "Không, không phải lúc nào cũng là đồng ý."
+     },
+     {
+      "ja": "「聞いています」という意味の時もあるからです。",
+      "vi": "Vì cũng có lúc nghĩa là \"tôi đang nghe\"."
+     },
+     {
+      "ja": "ですから、外国人に誤解されることがあります。",
+      "vi": "Nên đôi khi bị người nước ngoài hiểu lầm."
+     }
+    ],
+    "pattern": "〜わけではない",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "電話で、相手のあいづちがなかったら、どう思いますか。",
+    "vi": "Khi gọi điện mà đối phương không nói đệm, em thấy thế nào?",
+    "tips": [
+     {
+      "ja": "聞いているかどうか、不安になります。",
+      "vi": "Em thấy lo không biết họ có nghe không."
+     },
+     {
+      "ja": "電話では、相手の顔が見えないからです。",
+      "vi": "Vì qua điện thoại không thấy mặt."
+     },
+     {
+      "ja": "そんな時は、「聞こえますか」と聞きます。",
+      "vi": "Lúc đó em hỏi \"có nghe thấy không\"."
+     }
+    ],
+    "pattern": "不安になる",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "ベトナムと日本のあいづちは、どう違うと思いますか。",
+    "vi": "Theo em tiếng đệm của Việt Nam và Nhật khác nhau thế nào?",
+    "tips": [
+     {
+      "ja": "日本人のほうが、あいづちが多いと思います。",
+      "vi": "Em nghĩ người Nhật nói đệm nhiều hơn."
+     },
+     {
+      "ja": "話を聞くときの習慣は、国によって違うからです。",
+      "vi": "Vì thói quen khi nghe khác nhau tùy nước."
+     },
+     {
+      "ja": "ベトナム人は、相手が話し終わるまで黙っていることがあります。",
+      "vi": "Người Việt có khi im lặng đến lúc đối phương nói xong."
+     }
+    ],
+    "pattern": "Nによって違う",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "人の話を聞く時、どんなことに気をつけていますか。",
+    "vi": "Khi nghe người khác nói, bạn chú ý điều gì?",
+    "tips": [
+     {
+      "ja": "相手が話し終わるまで、黙って聞きます。",
+      "vi": "Tôi im lặng nghe đến khi họ nói xong."
+     },
+     {
+      "ja": "話を止めるのは、失礼だからです。",
+      "vi": "Vì ngắt lời là bất lịch sự."
+     },
+     {
+      "ja": "わからない時は、後で確かめます。",
+      "vi": "Lúc không hiểu thì tôi xác nhận lại sau."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "誤解されないために、どうしたらいいと思いますか。",
+    "vi": "Theo bạn làm sao để không bị hiểu lầm?",
+    "tips": [
+     {
+      "ja": "自分の気持ちを、はっきり伝えたらいいです。",
+      "vi": "Nên nói rõ cảm xúc của mình."
+     },
+     {
+      "ja": "考え方は人によって違うからです。",
+      "vi": "Vì cách nghĩ mỗi người mỗi khác."
+     },
+     {
+      "ja": "メールより、会って話すほうがいいと思います。",
+      "vi": "Tôi nghĩ gặp nói chuyện tốt hơn nhắn tin."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "大学にいるあいだに、何をしたいですか。",
+    "vi": "Trong thời gian học đại học bạn muốn làm gì?",
+    "tips": [
+     {
+      "ja": "大学にいるあいだに、日本へ留学したいです。",
+      "vi": "Trong lúc học đại học tôi muốn du học Nhật."
+     },
+     {
+      "ja": "日本語が上手になりたいからです。",
+      "vi": "Vì muốn giỏi tiếng Nhật."
+     },
+     {
+      "ja": "運転免許も取りたいです。",
+      "vi": "Tôi cũng muốn lấy bằng lái xe."
+     }
+    ],
+    "pattern": "〜あいだに",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "国によって違う習慣を、一つ話してください。",
+    "vi": "Hãy kể một thói quen khác nhau tùy nước.",
+    "tips": [
+     {
+      "ja": "挨拶のしかたは、国によって違います。",
+      "vi": "Cách chào hỏi khác nhau tùy nước."
+     },
+     {
+      "ja": "文化や考え方が違うからです。",
+      "vi": "Vì văn hóa và cách nghĩ khác nhau."
+     },
+     {
+      "ja": "日本人はお辞儀をしますが、ベトナム人は握手をします。",
+      "vi": "Người Nhật cúi chào, còn người Việt bắt tay."
+     }
+    ],
+    "pattern": "Nによって違う",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "週末は、いつも何をしますか。",
+    "vi": "Cuối tuần bạn hay làm gì?",
+    "tips": [
+     {
+      "ja": "たいてい家で休みますが、出かけることもあります。",
+      "vi": "Thường nghỉ ở nhà nhưng cũng có khi ra ngoài."
+     },
+     {
+      "ja": "一週間勉強して、疲れているからです。",
+      "vi": "Vì học cả tuần nên mệt."
+     },
+     {
+      "ja": "先週は、友だちと映画を見に行きました。",
+      "vi": "Tuần trước tôi đi xem phim với bạn."
+     }
+    ],
+    "pattern": "Vることがある",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本人は、みんなすしが好きだと思いますか。",
+    "vi": "Bạn có nghĩ người Nhật ai cũng thích sushi không?",
+    "tips": [
+     {
+      "ja": "いいえ、みんなが好きなわけではないと思います。",
+      "vi": "Không, tôi nghĩ không phải ai cũng thích."
+     },
+     {
+      "ja": "好きな食べ物は、人によって違うからです。",
+      "vi": "Vì món yêu thích mỗi người mỗi khác."
+     },
+     {
+      "ja": "ベトナム人も、みんなフォーが好きなわけではないです。",
+      "vi": "Người Việt cũng không phải ai cũng thích phở."
+     }
+    ],
+    "pattern": "〜わけではない",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "title": "男の仕事・女の仕事",
+  "vi": "Việc của nam, việc của nữ",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "家で、よく家事をしますか。",
+     "vi": "Ở nhà bạn có hay làm việc nhà không?",
+     "tips": [
+      {
+       "ja": "はい、します。",
+       "vi": "Có."
+      },
+      {
+       "ja": "両親が共働きだからです。",
+       "vi": "Vì bố mẹ đều đi làm."
+      },
+      {
+       "ja": "掃除と皿洗いをしています。",
+       "vi": "Tôi dọn dẹp và rửa bát."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、あまりしません。勉強が忙しいからです。",
+      "vi": "Không mấy khi. Vì bận học."
+     },
+     "src": "Liên hệ bản thân"
+    },
+    "follow": {
+     "q": "共働きの家庭では、男性も女性と同じぐらい家事をするべきだと思いますか。",
+     "vi": "Khi cả hai cùng đi làm, nam có nên làm việc nhà ngang nữ không?",
+     "tips": [
+      {
+       "ja": "はい、そう思います。",
+       "vi": "Có, tôi nghĩ vậy."
+      },
+      {
+       "ja": "二人とも働いているからです。",
+       "vi": "Vì cả hai đều đi làm."
+      },
+      {
+       "ja": "例えば、妻が料理、夫が掃除をします。",
+       "vi": "Ví dụ vợ nấu ăn, chồng dọn dẹp."
+      }
+     ],
+     "src": "Ý kiến"
+    }
+   },
+   {
+    "yesno": {
+     "q": "子どもの時、親に何かさせられましたか。",
+     "vi": "Hồi nhỏ bạn có bị bố mẹ bắt làm gì không?",
+     "tips": [
+      {
+       "ja": "はい、野菜を食べさせられました。",
+       "vi": "Có, tôi bị bắt ăn rau."
+      },
+      {
+       "ja": "体にいいからです。",
+       "vi": "Vì tốt cho cơ thể."
+      },
+      {
+       "ja": "嫌でしたが、今は大好きです。",
+       "vi": "Lúc đó ghét nhưng giờ rất thích."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、ありません。自由にさせてくれました。",
+      "vi": "Không. Bố mẹ cho tôi tự do."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "親になったら、子どもに家事をさせたいですか。",
+     "vi": "Nếu làm bố mẹ, bạn có muốn cho con làm việc nhà không?",
+     "tips": [
+      {
+       "ja": "はい、させたいです。",
+       "vi": "Có, tôi muốn."
+      },
+      {
+       "ja": "将来、必要なことだからです。",
+       "vi": "Vì sau này cần đến."
+      },
+      {
+       "ja": "男の子にも女の子にもさせます。",
+       "vi": "Con trai hay con gái đều cho làm."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "あなたは、どんな仕事がしたいですか。",
+    "vi": "Bạn muốn làm công việc gì?",
+    "tips": [
+     {
+      "ja": "エンジニアになりたいです。",
+      "vi": "Tôi muốn làm kỹ sư."
+     },
+     {
+      "ja": "ITが好きだからです。",
+      "vi": "Vì tôi thích IT."
+     },
+     {
+      "ja": "日本の企業で働きたいです。",
+      "vi": "Tôi muốn làm ở doanh nghiệp Nhật."
+     }
+    ],
+    "pattern": "職業",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "男の仕事と女の仕事は違うという考えを、どう思いますか。",
+    "vi": "Bạn nghĩ sao về quan niệm việc nam và việc nữ khác nhau?",
+    "tips": [
+     {
+      "ja": "古い考えだと思います。",
+      "vi": "Tôi nghĩ là quan niệm cũ."
+     },
+     {
+      "ja": "今は、男女の区別が少なくなったからです。",
+      "vi": "Vì giờ phân biệt nam nữ đã ít đi."
+     },
+     {
+      "ja": "例えば、女性の運転手もいます。",
+      "vi": "Ví dụ cũng có nữ tài xế."
+     }
+    ],
+    "pattern": "区別",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "看護師は、女性の仕事だと思いますか。",
+    "vi": "Bạn có nghĩ điều dưỡng là nghề của phụ nữ không?",
+    "tips": [
+     {
+      "ja": "いいえ、そう思いません。",
+      "vi": "Không, tôi không nghĩ vậy."
+     },
+     {
+      "ja": "男性の看護師も増えているからです。",
+      "vi": "Vì điều dưỡng nam cũng đang tăng."
+     },
+     {
+      "ja": "体力が必要な仕事もあります。",
+      "vi": "Cũng có những việc cần thể lực."
+     }
+    ],
+    "pattern": "区別・体力",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "女性が運転手や建築の仕事をすることを、どう思いますか。",
+    "vi": "Bạn nghĩ sao về việc phụ nữ làm tài xế hay làm xây dựng?",
+    "tips": [
+     {
+      "ja": "いいことだと思います。",
+      "vi": "Tôi nghĩ là tốt."
+     },
+     {
+      "ja": "好きな仕事をするべきだからです。",
+      "vi": "Vì nên làm công việc mình thích."
+     },
+     {
+      "ja": "ベトナムでも、女性の運転手がいます。",
+      "vi": "Ở Việt Nam cũng có nữ tài xế."
+     }
+    ],
+    "pattern": "Vるべきだ",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "ベトナムの男性は、家事をよくしていると思いますか。",
+    "vi": "Theo bạn đàn ông Việt Nam có hay làm việc nhà không?",
+    "tips": [
+     {
+      "ja": "若い人は、よくしていると思います。",
+      "vi": "Tôi nghĩ người trẻ thì có."
+     },
+     {
+      "ja": "共働きの家庭が増えたからです。",
+      "vi": "Vì gia đình cả hai cùng đi làm tăng lên."
+     },
+     {
+      "ja": "一方、祖父はあまりしません。",
+      "vi": "Mặt khác, ông tôi thì ít làm."
+     }
+    ],
+    "pattern": "一方・共働き",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "男性が育児休暇を取るのは、いいことだと思いますか。",
+    "vi": "Nam giới nghỉ phép chăm con có tốt không?",
+    "tips": [
+     {
+      "ja": "はい、いいことだと思います。",
+      "vi": "Có, tôi nghĩ là tốt."
+     },
+     {
+      "ja": "子どもの世話を分担できるからです。",
+      "vi": "Vì chia sẻ được việc chăm con."
+     },
+     {
+      "ja": "もっと多くの男性に取って欲しいものです。",
+      "vi": "Mong nhiều nam giới nghỉ hơn nữa."
+     }
+    ],
+    "pattern": "Vて欲しいものだ",
+    "src": "Ý kiến"
+   },
+   {
+    "general": true,
+    "q": "女性は結婚したら、仕事をやめるべきだと思いますか。",
+    "vi": "Em có nghĩ phụ nữ nên nghỉ việc sau khi kết hôn không?",
+    "tips": [
+     {
+      "ja": "いいえ、やめる必要はないと思います。",
+      "vi": "Không, em nghĩ không cần nghỉ."
+     },
+     {
+      "ja": "仕事を続けるかどうかは、自分で決めることだからです。",
+      "vi": "Vì có tiếp tục làm hay không là do mình tự quyết."
+     },
+     {
+      "ja": "夫が家事を分担すれば、仕事を続けられます。",
+      "vi": "Nếu chồng chia sẻ việc nhà thì có thể đi làm tiếp."
+     }
+    ],
+    "pattern": "Vるべきだ・分担",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "ITの仕事は、男性に合う仕事だと思いますか。",
+    "vi": "Em có nghĩ công việc IT hợp với nam giới không?",
+    "tips": [
+     {
+      "ja": "いいえ、男女の区別はないと思います。",
+      "vi": "Không, em nghĩ không phân biệt nam nữ."
+     },
+     {
+      "ja": "体力より、技術や考える力が大切だからです。",
+      "vi": "Vì kỹ năng và tư duy quan trọng hơn thể lực."
+     },
+     {
+      "ja": "私のクラスにも、よくできる女子学生がいます。",
+      "vi": "Lớp em cũng có nhiều bạn nữ học giỏi."
+     }
+    ],
+    "pattern": "区別・体力",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "あなたの家では、だれがどんな家事をしていますか。",
+    "vi": "Ở nhà em, ai làm việc nhà nào?",
+    "tips": [
+     {
+      "ja": "母が料理をして、父が掃除をしています。",
+      "vi": "Mẹ nấu ăn, bố dọn dẹp."
+     },
+     {
+      "ja": "両親は共働きなので、分担しているからです。",
+      "vi": "Vì bố mẹ đều đi làm nên chia nhau."
+     },
+     {
+      "ja": "私も、休みの日は進んで手伝っています。",
+      "vi": "Ngày nghỉ em cũng tự giác giúp."
+     }
+    ],
+    "pattern": "分担・共働き",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "男性も家事をするべきだと思いますか。",
+    "vi": "Bạn có nghĩ đàn ông cũng nên làm việc nhà không?",
+    "tips": [
+     {
+      "ja": "はい、するべきだと思います。",
+      "vi": "Có, tôi nghĩ nên làm."
+     },
+     {
+      "ja": "女性も外で働いているからです。",
+      "vi": "Vì phụ nữ cũng đi làm."
+     },
+     {
+      "ja": "みんなで家事を分担して欲しいものです。",
+      "vi": "Mong mọi người cùng chia việc nhà."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "親になったら、子どもに何をさせたいですか。",
+    "vi": "Nếu làm bố mẹ, bạn muốn cho con làm gì?",
+    "tips": [
+     {
+      "ja": "スポーツをさせたいです。",
+      "vi": "Tôi muốn cho con chơi thể thao."
+     },
+     {
+      "ja": "体が強くなるし、友だちもできるからです。",
+      "vi": "Vì khỏe người và có bạn."
+     },
+     {
+      "ja": "でも、嫌がることはさせたくないです。",
+      "vi": "Nhưng tôi không muốn bắt con làm điều con ghét."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "男の仕事と女の仕事は違うと思いますか。",
+    "vi": "Bạn có nghĩ việc của nam và nữ khác nhau không?",
+    "tips": [
+     {
+      "ja": "いいえ、違わないと思います。",
+      "vi": "Không, tôi nghĩ không khác."
+     },
+     {
+      "ja": "今は職業に男女の区別が少ないからです。",
+      "vi": "Vì giờ nghề nghiệp ít phân biệt nam nữ."
+     },
+     {
+      "ja": "例えば、男性の看護師も増えています。",
+      "vi": "Ví dụ điều dưỡng nam cũng đang tăng."
+     }
+    ],
+    "pattern": "区別・職業",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "将来、どんな仕事がしたいですか。",
+    "vi": "Tương lai bạn muốn làm công việc gì?",
+    "tips": [
+     {
+      "ja": "エンジニアになりたいです。",
+      "vi": "Tôi muốn làm kỹ sư."
+     },
+     {
+      "ja": "新しい技術が好きだからです。",
+      "vi": "Vì tôi thích công nghệ mới."
+     },
+     {
+      "ja": "人の生活を便利にするアプリを作りたいです。",
+      "vi": "Tôi muốn làm ứng dụng giúp cuộc sống tiện hơn."
+     }
+    ],
+    "pattern": "開発・技術",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "スマホの普及にともなって、何が変わりましたか。",
+    "vi": "Cùng với sự phổ biến của smartphone, điều gì đã thay đổi?",
+    "tips": [
+     {
+      "ja": "スマホの普及にともなって、生活が便利になりました。",
+      "vi": "Cùng với đó cuộc sống tiện hơn."
+     },
+     {
+      "ja": "どこでも買い物や連絡ができるからです。",
+      "vi": "Vì ở đâu cũng mua sắm, liên lạc được."
+     },
+     {
+      "ja": "一方、家族と話す時間は減りました。",
+      "vi": "Mặt khác, thời gian nói chuyện với gia đình giảm."
+     }
+    ],
+    "pattern": "〜にともなって・一方",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "あなたの国の気候は、どうですか。",
+    "vi": "Khí hậu nước bạn thế nào?",
+    "tips": [
+     {
+      "ja": "北と南で気候が違います。",
+      "vi": "Khí hậu miền Bắc và Nam khác nhau."
+     },
+     {
+      "ja": "ベトナムは南北に長いからです。",
+      "vi": "Vì Việt Nam kéo dài theo chiều Bắc Nam."
+     },
+     {
+      "ja": "北には四季があります。一方、南は雨季と乾季があります。",
+      "vi": "Miền Bắc có bốn mùa. Miền Nam thì có mùa mưa và mùa khô."
+     }
+    ],
+    "pattern": "一方",
+    "src": "Câu cũ"
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "title": "ことばの使い方",
+  "vi": "Cách dùng từ",
+  "pairs": [
+   {
+    "yesno": {
+     "q": "会社の人や先輩と話すとき、いつでも敬語を使うべきだと思いますか。",
+     "vi": "Khi nói chuyện với người trong công ty hay tiền bối, lúc nào cũng nên dùng kính ngữ không?",
+     "tips": [
+      {
+       "ja": "はい、そう思います。",
+       "vi": "Có, tôi nghĩ vậy."
+      },
+      {
+       "ja": "自分より上の人だからです。",
+       "vi": "Vì họ là người trên mình."
+      },
+      {
+       "ja": "使わないと、失礼になるかもしれません。",
+       "vi": "Không dùng thì có thể thất lễ."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、そう思いません。休み時間は使わなくてもいいです。仲良くなりたいからです。",
+      "vi": "Không. Giờ nghỉ không dùng cũng được. Vì muốn thân thiết hơn."
+     },
+     "src": "Tài liệu trên lớp"
+    },
+    "follow": {
+     "q": "敬語を使いすぎると、どんな問題があると思いますか。",
+     "vi": "Dùng kính ngữ quá nhiều thì có vấn đề gì?",
+     "tips": [
+      {
+       "ja": "仲良くなるのが難しいと思います。",
+       "vi": "Tôi nghĩ khó thân thiết."
+      },
+      {
+       "ja": "少し遠い感じがするからです。",
+       "vi": "Vì có cảm giác hơi xa cách."
+      },
+      {
+       "ja": "友だちには、使わなくてもいいです。",
+       "vi": "Với bạn bè thì không cần dùng."
+      }
+     ],
+     "src": "Ý kiến"
+    }
+   },
+   {
+    "yesno": {
+     "q": "あなたの国には、敬語がありますか。",
+     "vi": "Nước bạn có kính ngữ không?",
+     "tips": [
+      {
+       "ja": "はい、あります。",
+       "vi": "Có."
+      },
+      {
+       "ja": "年上の人を大切にするからです。",
+       "vi": "Vì coi trọng người lớn tuổi."
+      },
+      {
+       "ja": "ベトナム語では、「ạ」をつけます。",
+       "vi": "Trong tiếng Việt thì thêm \"ạ\"."
+      }
+     ],
+     "no": {
+      "ja": "いいえ、日本語のような敬語はありません。でも、丁寧なことばはあります。",
+      "vi": "Không có kính ngữ như tiếng Nhật. Nhưng có từ lịch sự."
+     },
+     "src": "Sách, phần mở bài hoặc viết văn"
+    },
+    "follow": {
+     "q": "日本語の敬語と、どちらが難しいですか。",
+     "vi": "So với kính ngữ tiếng Nhật, cái nào khó hơn?",
+     "tips": [
+      {
+       "ja": "日本語の敬語のほうが難しいです。",
+       "vi": "Kính ngữ tiếng Nhật khó hơn."
+      },
+      {
+       "ja": "尊敬語と謙譲語があるからです。",
+       "vi": "Vì có tôn kính ngữ và khiêm nhường ngữ."
+      },
+      {
+       "ja": "例えば、「食べる」は「召し上がる」になります。",
+       "vi": "Ví dụ 食べる thành 召し上がる."
+      }
+     ],
+     "src": "Liên hệ bản thân"
+    }
+   }
+  ],
+  "open": [
+   {
+    "q": "日本語の何が難しいですか。",
+    "vi": "Tiếng Nhật khó ở điểm nào?",
+    "tips": [
+     {
+      "ja": "漢字が難しいです。",
+      "vi": "Chữ Hán khó."
+     },
+     {
+      "ja": "読み方がたくさんあるからです。",
+      "vi": "Vì có nhiều cách đọc."
+     },
+     {
+      "ja": "敬語も、よくまちがえます。",
+      "vi": "Kính ngữ tôi cũng hay nhầm."
+     }
+    ],
+    "pattern": "〜からです",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "q": "友だちと話す時と先生と話す時、ことばの使い方は違いますか。",
+    "vi": "Khi nói với bạn và với thầy cô, cách dùng từ của bạn có khác không?",
+    "tips": [
+     {
+      "ja": "はい、違います。",
+      "vi": "Có, khác."
+     },
+     {
+      "ja": "先生は、年上の人だからです。",
+      "vi": "Vì thầy cô là người lớn tuổi hơn."
+     },
+     {
+      "ja": "友だちには、敬語を使いません。",
+      "vi": "Với bạn thì tôi không dùng kính ngữ."
+     }
+    ],
+    "pattern": "敬語",
+    "src": "Liên hệ bản thân"
+   },
+   {
+    "q": "敬語が上手になるために、どうしたらいいと思いますか。",
+    "vi": "Theo bạn làm sao để giỏi kính ngữ?",
+    "tips": [
+     {
+      "ja": "毎日、少しずつ使ったらいいです。",
+      "vi": "Nên dùng mỗi ngày một ít."
+     },
+     {
+      "ja": "使わないと、忘れてしまうからです。",
+      "vi": "Vì không dùng thì sẽ quên."
+     },
+     {
+      "ja": "私は、先生と話す時に練習しています。",
+      "vi": "Tôi luyện khi nói chuyện với thầy cô."
+     }
+    ],
+    "pattern": "〜ため（目的）",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "正しいことばを使うことは、大切だと思いますか。",
+    "vi": "Dùng từ đúng có quan trọng không?",
+    "tips": [
+     {
+      "ja": "はい、大切だと思います。",
+      "vi": "Có, tôi nghĩ quan trọng."
+     },
+     {
+      "ja": "まちがえると、誤解されるからです。",
+      "vi": "Vì nói sai thì bị hiểu lầm."
+     },
+     {
+      "ja": "意味を確認せずに使うのは、よくないです。",
+      "vi": "Dùng mà không kiểm tra nghĩa là không tốt."
+     }
+    ],
+    "pattern": "Vずに",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "若い人のことばが乱れていることを、どう思いますか。",
+    "vi": "Bạn nghĩ gì về việc ngôn từ giới trẻ bị lệch chuẩn?",
+    "tips": [
+     {
+      "ja": "しかたがないと思います。",
+      "vi": "Tôi nghĩ cũng đành vậy."
+     },
+     {
+      "ja": "ことばは変化していくものだからです。",
+      "vi": "Vì ngôn ngữ sẽ dần thay đổi."
+     },
+     {
+      "ja": "でも、会社では正しいことばを使うべきです。",
+      "vi": "Nhưng ở công ty nên dùng từ đúng."
+     }
+    ],
+    "pattern": "Vていく・Vるべきだ",
+    "src": "Ý kiến"
+   },
+   {
+    "q": "日本語をまちがえたことがありますか。",
+    "vi": "Bạn đã từng nói sai tiếng Nhật chưa?",
+    "tips": [
+     {
+      "ja": "はい、何回もあります。",
+      "vi": "Có, nhiều lần."
+     },
+     {
+      "ja": "日本語の勉強を始めたばかりだったからです。",
+      "vi": "Vì lúc đó mới học tiếng Nhật."
+     },
+     {
+      "ja": "先生に「召し上がります」と言う代わりに、「食べます」と言いました。",
+      "vi": "Với thầy cô, tôi nói 食べます thay vì 召し上がります."
+     }
+    ],
+    "pattern": "Vる代わりに",
+    "src": "Sách, phần mở bài hoặc viết văn"
+   },
+   {
+    "general": true,
+    "q": "いつも敬語を使ったほうがいいと思いますか。",
+    "vi": "Em có nghĩ lúc nào cũng nên dùng kính ngữ không?",
+    "tips": [
+     {
+      "ja": "はい、使ったほうがいいと思います。",
+      "vi": "Có, em nghĩ nên dùng."
+     },
+     {
+      "ja": "相手を大切にする気持ちが伝わるからです。",
+      "vi": "Vì thể hiện được sự tôn trọng đối phương."
+     },
+     {
+      "ja": "特に、先生や会社の人には使うべきです。",
+      "vi": "Đặc biệt nên dùng với thầy cô và người ở công ty."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、いつもは必要ないと思います。友だちに使うと、遠い感じがするからです。",
+     "vi": "Không cần lúc nào cũng dùng. Vì dùng với bạn bè sẽ thấy xa cách."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "大学で、敬語をどんな時に使いますか。",
+    "vi": "Ở trường đại học em dùng kính ngữ khi nào?",
+    "tips": [
+     {
+      "ja": "先生にメールを書く時に使います。",
+      "vi": "Em dùng khi viết email cho thầy cô."
+     },
+     {
+      "ja": "友だちに話すように書くと、失礼だからです。",
+      "vi": "Vì viết như nói với bạn thì thất lễ."
+     },
+     {
+      "ja": "例えば、「先生はいらっしゃいますか」と書きます。",
+      "vi": "Ví dụ em viết \"先生はいらっしゃいますか\"."
+     }
+    ],
+    "pattern": "尊敬語",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "尊敬語と謙譲語と、どちらが難しいですか。",
+    "vi": "Tôn kính ngữ và khiêm nhường ngữ, cái nào khó hơn?",
+    "tips": [
+     {
+      "ja": "謙譲語のほうが難しいです。",
+      "vi": "Khiêm nhường ngữ khó hơn."
+     },
+     {
+      "ja": "自分のことを低く言う習慣に、慣れていないからです。",
+      "vi": "Vì em chưa quen cách hạ mình khi nói."
+     },
+     {
+      "ja": "「行く」は、謙譲語では「参ります」になります。",
+      "vi": "\"行く\" trong khiêm nhường ngữ là \"参ります\"."
+     }
+    ],
+    "pattern": "謙譲語",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "敬語を知らずに日本の会社で働くのは、問題だと思いますか。",
+    "vi": "Em có nghĩ làm ở công ty Nhật mà không biết kính ngữ là có vấn đề không?",
+    "tips": [
+     {
+      "ja": "はい、問題だと思います。",
+      "vi": "Có, em nghĩ là có vấn đề."
+     },
+     {
+      "ja": "お客さんに失礼なことを言ってしまうからです。",
+      "vi": "Vì sẽ lỡ nói điều thất lễ với khách."
+     },
+     {
+      "ja": "働く前に、練習によって慣れておくべきです。",
+      "vi": "Trước khi đi làm nên luyện cho quen."
+     }
+    ],
+    "pattern": "Vずに・Nによって",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "日本語の敬語は難しいですか。",
+    "vi": "Kính ngữ tiếng Nhật có khó không?",
+    "tips": [
+     {
+      "ja": "はい、とても難しいです。",
+      "vi": "Có, rất khó."
+     },
+     {
+      "ja": "相手によって、使い方が変わるからです。",
+      "vi": "Vì cách dùng đổi tùy đối phương."
+     },
+     {
+      "ja": "例えば、「食べる」は「召し上がる」になります。",
+      "vi": "Ví dụ 食べる thành 召し上がる."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、あまり難しくないです。毎日練習しているからです。",
+     "vi": "Không khó lắm. Vì ngày nào tôi cũng luyện."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "年上の人と話す時、どう話すべきですか。",
+    "vi": "Khi nói với người lớn tuổi thì nên nói thế nào?",
+    "tips": [
+     {
+      "ja": "丁寧に話すべきです。",
+      "vi": "Nên nói lịch sự."
+     },
+     {
+      "ja": "失礼なことばは、相手を怒らせるからです。",
+      "vi": "Vì lời thất lễ làm đối phương giận."
+     },
+     {
+      "ja": "ベトナム語でも、「ạ」をつけて話します。",
+      "vi": "Trong tiếng Việt cũng thêm \"ạ\"."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "朝ごはんを食べずに、学校へ来ることがありますか。",
+    "vi": "Bạn có khi nào đến trường mà không ăn sáng không?",
+    "tips": [
+     {
+      "ja": "はい、時々あります。",
+      "vi": "Có, thỉnh thoảng."
+     },
+     {
+      "ja": "寝坊して、時間がないからです。",
+      "vi": "Vì ngủ quên, không có thời gian."
+     },
+     {
+      "ja": "そんな時は、ご飯の代わりに牛乳を飲みます。",
+      "vi": "Lúc đó tôi uống sữa thay cơm."
+     }
+    ],
+    "no": {
+     "ja": "いいえ、ありません。食べないと、勉強できないからです。",
+     "vi": "Không. Vì không ăn thì không học được."
+    },
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "朝ごはんは、毎日食べるべきだと思いますか。",
+    "vi": "Bạn có nghĩ nên ăn sáng hằng ngày không?",
+    "tips": [
+     {
+      "ja": "はい、食べるべきだと思います。",
+      "vi": "Có, tôi nghĩ nên ăn."
+     },
+     {
+      "ja": "食べないと、元気が出ないからです。",
+      "vi": "Vì không ăn thì không có sức."
+     },
+     {
+      "ja": "時間がない日は、パンだけでもいいと思います。",
+      "vi": "Ngày không có thời gian thì chỉ bánh mì cũng được."
+     }
+    ],
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "学生は、何をするべきだと思いますか。",
+    "vi": "Theo bạn sinh viên nên làm gì?",
+    "tips": [
+     {
+      "ja": "よく勉強するべきだと思います。",
+      "vi": "Tôi nghĩ nên học hành chăm chỉ."
+     },
+     {
+      "ja": "将来の仕事に必要だからです。",
+      "vi": "Vì cần cho công việc tương lai."
+     },
+     {
+      "ja": "勉強の代わりに、遊んでばかりいるのはよくないです。",
+      "vi": "Chơi suốt thay vì học là không tốt."
+     }
+    ],
+    "pattern": "Vるべきだ",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "インターネットによって、何が便利になりましたか。",
+    "vi": "Nhờ internet, điều gì trở nên tiện lợi?",
+    "tips": [
+     {
+      "ja": "インターネットによって、勉強が便利になりました。",
+      "vi": "Nhờ internet việc học tiện hơn."
+     },
+     {
+      "ja": "知りたいことがすぐ調べられるからです。",
+      "vi": "Vì tra được ngay điều muốn biết."
+     },
+     {
+      "ja": "私は毎日、日本のニュースを読んでいます。",
+      "vi": "Tôi đọc tin tức Nhật hằng ngày."
+     }
+    ],
+    "pattern": "Nによって（手段）",
+    "src": "Câu cũ"
+   },
+   {
+    "general": true,
+    "q": "車の代わりに、何を使ったらいいと思いますか。",
+    "vi": "Thay cho ô tô nên dùng gì?",
+    "tips": [
+     {
+      "ja": "車の代わりに、バスを使ったらいいです。",
+      "vi": "Nên dùng xe buýt thay ô tô."
+     },
+     {
+      "ja": "空気が汚れないし、安いからです。",
+      "vi": "Vì không ô nhiễm không khí và rẻ."
+     },
+     {
+      "ja": "近い所なら、歩いて行くべきです。",
+      "vi": "Chỗ gần thì nên đi bộ."
+     }
+    ],
+    "pattern": "Nの代わりに・Vるべきだ",
+    "src": "Câu cũ"
+   }
+  ]
+ }
+]

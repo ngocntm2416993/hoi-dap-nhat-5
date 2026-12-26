@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8"><title>Hỏi đáp Nhật 5</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c1112);--ink:light-dark(#2a1416,#fbecea);--field:light-dark(#ffc9c4,#4b1f22);--soft:light-dark(#fff0ee,#2d1a1c);--red:light-dark(#cf1f2b,#ff8a83);--on:light-dark(#fff,#2a0d0f);--dim:light-dark(#71494c,#d3aaa7)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,"Yu Gothic UI","Hiragino Sans","Noto Sans JP",sans-serif}
+header{background:var(--field)}.w{max-width:760px;margin:auto;padding:20px max(16px,4vw)}
+h1{font-size:28px;margin:0;line-height:1.2}h2{margin:0 0 8px}p{margin:.4em 0}
+button,select{font:inherit;color:inherit;min-height:46px;border-radius:24px;border:2px solid var(--ink);background:var(--bg);padding:8px 20px;font-weight:600;cursor:pointer}
+button.red{background:var(--red);border-color:var(--red);color:var(--on)}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+label.c{display:flex;gap:10px;align-items:center;min-height:42px}input{width:20px;height:20px;accent-color:var(--red)}
+.f{display:grid;gap:14px;justify-items:start}select{width:min(420px,100%);border-radius:12px}
+.dim{color:var(--dim)}.sm{font-size:15px}
+#time{font-size:clamp(72px,20vw,128px);font-weight:800;line-height:1;text-align:center;color:var(--red);font-variant-numeric:tabular-nums;margin:14px 0}
+.bar{height:12px;border-radius:6px;background:var(--soft);overflow:hidden}.bar i{display:block;height:100%;background:var(--red)}
+#run .row{justify-content:center;margin:20px 0}
+.jq{font-size:clamp(20px,4vw,25px);font-weight:700;line-height:1.9;margin:0}#q{text-align:center;min-height:3em}
+rt{font-size:.55em}.norb rt{display:none}
+.tip{background:var(--soft);border-radius:16px;padding:14px 18px;margin-top:14px}
+.tip dl{display:grid;grid-template-columns:7.5em 1fr;gap:10px 14px;margin:10px 0}.tip dt{font-weight:700;color:var(--red)}.tip dd{margin:0;line-height:1.9}
+.tip dd span{display:block;line-height:1.5}
+form.tip label{display:block;margin-top:12px;font-weight:700;color:var(--red)}form.tip textarea{display:block;width:100%;font:inherit;color:var(--ink);background:var(--bg);border:2px solid var(--field);border-radius:10px;padding:8px 12px;margin-top:4px;resize:vertical;field-sizing:content}form.tip textarea.v{font-size:15px}form.tip .row{justify-content:flex-start!important;margin:14px 0 0!important}
+button:disabled{opacity:.45;cursor:default}
+.card{border-top:3px solid var(--ink);padding:18px 0 24px}
+@media(max-width:480px){.tip dl{grid-template-columns:1fr;gap:0}.tip dd{margin-bottom:10px}}
+</style></head><body>
+<header><div class="w"><h1>Hỏi đáp Nhật 5</h1></div></header>
+<main class="w">
+<p id="msg" role="status"></p>
+<section id="set" class="f">
+  <p>Mỗi lượt 5 câu. Mỗi câu 1 phút 30 giây, tính cả suy nghĩ và trả lời.</p>
+  <label>Chủ đề của 2 câu đầu<br><select id="topic"><option value="0">Ngẫu nhiên</option></select></label>
+  <label>Giọng đọc<br><select id="voice"></select></label>
+  <label>Tốc độ đọc<br><select id="rate"><option value="1">Bình thường</option><option value="0.8">Chậm</option></select></label>
+  <label class="c"><input type="checkbox" id="show">Hiện chữ câu hỏi ngay khi đọc</label>
+  <label class="c"><input type="checkbox" id="exam">Thi liền 5 câu, xem gợi ý ở cuối lượt</label>
+  <label class="c"><input type="checkbox" id="general">Hỏi thêm cả các câu cũ (ít sát bài hơn)</label>
+  <div class="row"><button class="red" id="go">Bắt đầu</button><button id="tolist">Danh sách câu hỏi và gợi ý</button></div>
+</section>
+<section id="run" hidden>
+  <p id="pos" style="text-align:center"></p>
+  <div id="time"></div><div class="bar"><i id="bar"></i></div>
+  <div class="row"><button class="red" id="done">Trả lời xong</button><button id="again">Nghe lại</button><button id="reveal">Hiện câu hỏi</button><button id="pause">Dừng đếm giờ</button><button id="hint">Xem gợi ý</button><button id="quit">Thoát</button></div>
+  <div id="q"></div><div id="tip"></div>
+</section>
+<section id="end" hidden><h2>Xong lượt</h2><div class="row"><button class="red" id="more">Lượt mới</button><button id="home">Về đầu</button><label class="c"><input type="checkbox" id="rb" checked>Furigana</label></div><div id="all"></div></section>
+<section id="list" hidden><h2>Danh sách câu hỏi và gợi ý</h2>
+  <div class="row"><select id="filter" aria-label="Lọc câu hỏi"></select><button id="listhome">Về đầu</button></div>
+  <p class="sm dim" id="count"></p><div id="rows"></div></section>
+</main><script src="app.js"></script></body></html>
